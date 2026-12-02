@@ -1,0 +1,3400 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이주연 포트폴리오 | Webtoon Artist & Story Creator</title>
+  <meta name="description" content="따뜻한 성장 서사와 동화적 이미지로 이야기를 만드는 이주연의 웹툰 포트폴리오. 선(線)이 걷는 이야기책." />
+
+  <!-- 파비콘 & SNS/카카오톡 공유용 Open Graph 메타태그 -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:url" content="https://lido000.github.io/" />
+  <meta property="og:title" content="이주연 포트폴리오 | 선(線)이 걷는 이야기책" />
+  <meta property="og:description" content="따뜻한 성장 서사와 동화적 이미지로 이야기를 만드는 웹툰 작가·스토리 크리에이터 이주연의 포트폴리오입니다." />
+  <meta property="og:image" content="https://lido000.github.io/media/image2.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="이주연 포트폴리오 | 선(線)이 걷는 이야기책" />
+  <meta name="twitter:description" content="따뜻한 성장 서사와 동화적 이미지로 이야기를 만드는 웹툰 작가·스토리 크리에이터 이주연의 포트폴리오입니다." />
+  <meta name="twitter:image" content="https://lido000.github.io/media/image2.png" />
+  
+  <!-- 웹폰트: 고운바탕, Noto Serif KR, Inter, Nanum Pen Script, EB Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Batang:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F5F1E8',
+            'paper-soft': '#FBF9F4',
+            ink: '#282722',
+            'ink-mute': '#77736A',
+            'line-border': '#D8D0C3',
+            olive: '#74765A',
+            rust: '#9A5F4B',
+          },
+          fontFamily: {
+            title: ['"Gowun Batang"', '"Noto Serif KR"', 'serif'],
+            serif: ['"Noto Serif KR"', 'serif'],
+            body: ['Inter', '"Noto Sans KR"', '-apple-system', 'sans-serif'],
+            en: ['"Cormorant Garamond"', '"EB Garamond"', 'serif'],
+            hand: ['"Nanum Pen Script"', 'cursive'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 기본 리셋 & 부드러운 스크롤 */
+    :root {
+      --paper: #F5F1E8;
+      --paper-soft: #FBF9F4;
+      --ink: #282722;
+      --ink-mute: #77736A;
+      --line: #D8D0C3;
+      --olive: #74765A;
+      --rust: #9A5F4B;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-x: hidden;
+      selection-background-color: var(--olive);
+      selection-color: #ffffff;
+    }
+
+    ::selection {
+      background: #74765A;
+      color: #FAF8F5;
+    }
+
+    /* 드롭캡 */
+    .drop-cap::first-letter {
+      float: left;
+      font-family: 'Gowun Batang', serif;
+      font-size: 3.4em;
+      line-height: 0.85;
+      padding-top: 4px;
+      padding-right: 12px;
+      padding-bottom: 2px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* 마스킹 테이프 효과 */
+    .masking-tape {
+      background: rgba(227, 218, 201, 0.82);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      backdrop-filter: blur(1px);
+    }
+
+    /* 점선 리더 (목차용) */
+    .dotted-leader {
+      border-bottom: 2px dotted #C7BFB0;
+      flex-grow: 1;
+      margin: 0 12px 6px 12px;
+    }
+
+    /* 책갈피 리본 꼬리 */
+    .ribbon-tail {
+      width: 0;
+      height: 0;
+      border-left: 16px solid transparent;
+      border-right: 16px solid transparent;
+      border-top: 10px solid var(--olive);
+    }
+
+    /* 부드러운 텍스트 그림자 및 이미지 프레임 */
+    .paper-frame {
+      background-color: var(--paper-soft);
+      border: 1px solid var(--line);
+      box-shadow: 0 2px 12px rgba(40, 39, 34, 0.04);
+    }
+
+    /* 스크롤바 커스텀 */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5F1E8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C8C0B2;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #74765A;
+    }
+
+    /* 부드러운 페이드인 애니메이션 클래스 */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="relative min-h-screen">
+
+  <!-- ==============================================================
+       카메라 인트로 오버레이 (v2 — 한국어 + 디테일 카메라)
+       ============================================================== -->
+  <div id="cameraIntro" style="
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #15120E;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  ">
+    <!-- 필름 그레인 -->
+    <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.07;pointer-events:none;" aria-hidden="true">
+      <filter id="ci-noise">
+        <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="4" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#ci-noise)"/>
+    </svg>
+
+    <!-- 상단 힌트 -->
+    <p id="cameraHint" style="
+      position: absolute;
+      top: clamp(24px,4vh,44px);
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Gowun Batang', 'Noto Serif KR', serif;
+      font-size: clamp(11px, 1.6vw, 14px);
+      letter-spacing: 0.38em;
+      color: #8A7F70;
+      white-space: nowrap;
+      opacity: 0;
+      animation: ciHintFade 0.9s ease 1.8s forwards;
+    ">포트폴리오에 입장하시려면 셔터를 눌러주세요</p>
+
+    <!-- 카메라 SVG 본체 -->
+    <div id="cameraBody" style="
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+      transform: scale(0.55) translateY(40px);
+      opacity: 0;
+      animation: ciCameraAppear 1s cubic-bezier(0.16,1,0.3,1) 0.4s forwards;
+      filter: drop-shadow(0 32px 64px rgba(0,0,0,0.8)) drop-shadow(0 8px 24px rgba(0,0,0,0.5));
+    " onclick="triggerShutter()" role="button" aria-label="셔터 버튼 — 클릭하여 포트폴리오 입장">
+
+      <!-- ======= 디테일 카메라 SVG (SLR 스타일) ======= -->
+      <svg viewBox="0 0 500 360" width="clamp(280px,50vw,540px)" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- 렌즈 그라디언트 -->
+          <radialGradient id="lensGrad" cx="38%" cy="35%" r="62%">
+            <stop offset="0%" stop-color="#344560"/>
+            <stop offset="30%" stop-color="#1A2535"/>
+            <stop offset="65%" stop-color="#0C1018"/>
+            <stop offset="100%" stop-color="#050709"/>
+          </radialGradient>
+          <!-- 렌즈 반사 그라디언트 -->
+          <radialGradient id="lensReflex" cx="30%" cy="28%" r="55%">
+            <stop offset="0%" stop-color="rgba(255,255,255,0.12)"/>
+            <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+          </radialGradient>
+          <!-- 몸통 그라디언트 -->
+          <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#38322C"/>
+            <stop offset="100%" stop-color="#201C18"/>
+          </linearGradient>
+          <!-- 그립 그라디언트 -->
+          <linearGradient id="gripGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#2A2420"/>
+            <stop offset="100%" stop-color="#1C1915"/>
+          </linearGradient>
+          <!-- 셔터 버튼 그라디언트 -->
+          <radialGradient id="shutterGrad" cx="40%" cy="30%" r="65%">
+            <stop offset="0%" stop-color="#E07A55"/>
+            <stop offset="60%" stop-color="#C0613A"/>
+            <stop offset="100%" stop-color="#8C3E22"/>
+          </radialGradient>
+          <!-- 다이얼 그라디언트 -->
+          <radialGradient id="dialGrad" cx="40%" cy="35%" r="65%">
+            <stop offset="0%" stop-color="#4A453E"/>
+            <stop offset="100%" stop-color="#201E1A"/>
+          </radialGradient>
+          <!-- 그림자 필터 -->
+          <filter id="innerShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="2" result="blur"/>
+            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+          </filter>
+          <!-- 렌즈 외곽 광택 -->
+          <linearGradient id="lensRimGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6A6058"/>
+            <stop offset="50%" stop-color="#3A3530"/>
+            <stop offset="100%" stop-color="#5A5248"/>
+          </linearGradient>
+        </defs>
+
+        <!-- ── 그립부 (좌측, 먼저 그려서 뒤로) ── -->
+        <rect x="8" y="88" width="62" height="230" rx="20" fill="url(#gripGrad)" stroke="#3A342E" stroke-width="1.5"/>
+        <!-- 그립 텍스처 세로줄 -->
+        <rect x="16" y="108" width="4" height="180" rx="2" fill="#181512" opacity="0.55"/>
+        <rect x="24" y="108" width="4" height="180" rx="2" fill="#181512" opacity="0.45"/>
+        <rect x="32" y="108" width="4" height="180" rx="2" fill="#181512" opacity="0.35"/>
+        <rect x="40" y="108" width="4" height="180" rx="2" fill="#181512" opacity="0.25"/>
+        <!-- 그립 하단 로고 -->
+        <rect x="14" y="264" width="44" height="28" rx="4" fill="#1A1612" stroke="#2E2924" stroke-width="1"/>
+        <text x="36" y="282" text-anchor="middle" font-size="7" fill="#5A5248" font-family="'Cormorant Garamond',serif" letter-spacing="1.5">JY</text>
+
+        <!-- ── 카메라 메인 몸통 ── -->
+        <rect x="58" y="88" width="410" height="232" rx="16" fill="url(#bodyGrad)" stroke="#3E3830" stroke-width="1.5"/>
+        <!-- 몸통 상단 하이라이트 -->
+        <rect x="70" y="89" width="386" height="4" rx="2" fill="rgba(255,255,255,0.05)"/>
+        <!-- 몸통 측면 에지 하이라이트 -->
+        <rect x="59" y="100" width="3" height="208" rx="1.5" fill="rgba(255,255,255,0.04)"/>
+
+        <!-- ── 상단 돌출부 (펜타프리즘 뷰파인더 하우징) ── -->
+        <!-- 사다리꼴 형태 -->
+        <path d="M 160 46 L 330 46 L 350 88 L 140 88 Z" fill="#2C2724" stroke="#3E3830" stroke-width="1.5"/>
+        <!-- 상단 하이라이트 -->
+        <path d="M 162 47 L 328 47 L 346 84 L 144 84 Z" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+        <!-- ── 플래시 슈 ── -->
+        <rect x="230" y="40" width="78" height="10" rx="2" fill="#252220" stroke="#3E3830" stroke-width="1"/>
+        <rect x="232" y="42" width="74" height="6" rx="1" fill="#1A1815" stroke="#4A4538" stroke-width="0.5"/>
+
+        <!-- ── 뷰파인더 창 ── -->
+        <rect x="168" y="52" width="52" height="30" rx="4" fill="#0A0908" stroke="#5A5248" stroke-width="1.5"/>
+        <rect x="170" y="54" width="48" height="26" rx="3" fill="#0F1922"/>
+        <!-- 뷰파인더 내부 조준선 -->
+        <line x1="194" y1="58" x2="194" y2="76" stroke="#3A5070" stroke-width="0.7" opacity="0.6"/>
+        <line x1="172" y1="67" x2="216" y2="67" stroke="#3A5070" stroke-width="0.7" opacity="0.6"/>
+        <rect x="184" y="61" width="20" height="12" rx="1" fill="none" stroke="#4A6080" stroke-width="0.6" opacity="0.5"/>
+        <!-- 뷰파인더 외곽 반사 -->
+        <rect x="170" y="54" width="48" height="6" rx="2" fill="rgba(255,255,255,0.04)"/>
+
+        <!-- ── 셔터 버튼 (상단, 입체감 강화) ── -->
+        <!-- 셔터 받침대 -->
+        <ellipse cx="390" cy="68" rx="20" ry="8" fill="#201C18" stroke="#3A3428" stroke-width="1"/>
+        <!-- 셔터 버튼 본체 -->
+        <circle id="shutterBtn" cx="390" cy="62" r="17" fill="url(#shutterGrad)" stroke="#D47055" stroke-width="1.5"/>
+        <!-- 셔터 버튼 내부 오목한 느낌 -->
+        <circle cx="390" cy="62" r="12" fill="#B85840" opacity="0.5"/>
+        <!-- 셔터 버튼 하이라이트 -->
+        <ellipse cx="384" cy="56" rx="6" ry="4" fill="rgba(255,255,255,0.18)" transform="rotate(-15 384 56)"/>
+        <!-- 셔터 버튼 중앙 돌기 -->
+        <circle cx="390" cy="62" r="4" fill="#A04A30" stroke="#C06040" stroke-width="0.8"/>
+
+        <!-- ── 모드 다이얼 (상단 우측) ── -->
+        <circle cx="440" cy="88" r="30" fill="#1E1C18" stroke="#3A3530" stroke-width="1.5"/>
+        <circle cx="440" cy="88" r="26" fill="url(#dialGrad)" stroke="#2E2C28" stroke-width="1"/>
+        <!-- 다이얼 눈금선 -->
+        <g stroke="#5A5248" stroke-width="1.2" stroke-linecap="round">
+          <line x1="440" y1="62" x2="440" y2="68"/>
+          <line x1="440" y1="108" x2="440" y2="114"/>
+          <line x1="414" y1="88" x2="420" y2="88"/>
+          <line x1="460" y1="88" x2="466" y2="88"/>
+          <line x1="421" y1="69" x2="425" y2="73"/>
+          <line x1="455" y1="103" x2="459" y2="107"/>
+          <line x1="421" y1="107" x2="425" y2="103"/>
+          <line x1="455" y1="73" x2="459" y2="69"/>
+        </g>
+        <!-- 다이얼 모드 표시 -->
+        <text x="440" y="92" text-anchor="middle" font-size="8" fill="#8A7F70" font-family="'Cormorant Garamond',serif" letter-spacing="1">M</text>
+        <!-- 현재 선택 표시 삼각형 -->
+        <polygon points="440,60 436,55 444,55" fill="#C86A45" opacity="0.9"/>
+
+        <!-- ── ISO 다이얼 (상단 좌측) ── -->
+        <circle cx="168" cy="88" r="22" fill="#1E1C18" stroke="#3A3530" stroke-width="1"/>
+        <circle cx="168" cy="88" r="18" fill="url(#dialGrad)"/>
+        <text x="168" y="92" text-anchor="middle" font-size="7" fill="#7A7068" font-family="'Cormorant Garamond',serif" letter-spacing="0.5">ISO</text>
+        <g stroke="#4A4538" stroke-width="1" stroke-linecap="round">
+          <line x1="168" y1="66" x2="168" y2="71"/>
+          <line x1="168" y1="105" x2="168" y2="110"/>
+          <line x1="146" y1="88" x2="151" y2="88"/>
+          <line x1="185" y1="88" x2="190" y2="88"/>
+        </g>
+
+        <!-- ── 렌즈 마운트 링 (외곽 ~ 내부 순서로) ── -->
+        <!-- 최외곽 마운트 플랜지 -->
+        <circle cx="248" cy="208" r="118" fill="#18150F" stroke="#28231C" stroke-width="2"/>
+        <!-- 마운트 링 1 -->
+        <circle cx="248" cy="208" r="112" fill="#201D18" stroke="url(#lensRimGrad)" stroke-width="2.5"/>
+        <!-- 외부 베젤 -->
+        <circle cx="248" cy="208" r="104" fill="#252220" stroke="#4A4540" stroke-width="1.5"/>
+        <!-- 포커스 링 (텍스처) -->
+        <circle cx="248" cy="208" r="98" fill="#1E1B18" stroke="#3A3530" stroke-width="1"/>
+        <!-- 포커스 링 눈금 -->
+        <g opacity="0.35" stroke="#8A7F70" stroke-width="0.8">
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(0 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(15 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(30 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(45 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(60 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(75 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(90 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(105 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(120 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(135 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(150 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(165 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(180 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(195 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(210 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(225 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(240 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(255 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(270 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(285 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(300 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(315 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="118" transform="rotate(330 248 208)"/>
+          <line x1="248" y1="110" x2="248" y2="115" transform="rotate(345 248 208)"/>
+        </g>
+        <!-- 줌 링 -->
+        <circle cx="248" cy="208" r="88" fill="#1A1715" stroke="#4A4538" stroke-width="1.2"/>
+        <!-- 조리개 링 -->
+        <circle cx="248" cy="208" r="78" fill="#161412" stroke="#5A5248" stroke-width="1"/>
+
+        <!-- 조리개 블레이드 (8매, 보다 현실적) -->
+        <g opacity="0.22" fill="#6B6258">
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(0 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(22.5 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(45 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(67.5 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(90 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(112.5 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(135 248 208)"/>
+          <ellipse cx="248" cy="168" rx="7" ry="24" transform="rotate(157.5 248 208)"/>
+        </g>
+
+        <!-- 렌즈 내부 유리 -->
+        <circle cx="248" cy="208" r="68" fill="#0A0C10"/>
+        <circle cx="248" cy="208" r="66" fill="url(#lensGrad)"/>
+        <!-- 렌즈 반사 코팅 -->
+        <circle cx="248" cy="208" r="64" fill="url(#lensReflex)"/>
+        <!-- 렌즈 중앙 하이라이트 (작은 반점) -->
+        <ellipse cx="228" cy="186" rx="18" ry="11" fill="white" opacity="0.055" transform="rotate(-25 228 186)"/>
+        <ellipse cx="234" cy="192" rx="8" ry="5" fill="white" opacity="0.08" transform="rotate(-25 234 192)"/>
+        <circle cx="258" cy="218" rx="3" ry="3" fill="rgba(50,80,130,0.15)" r="3"/>
+
+        <!-- 렌즈 텍스트 링 -->
+        <path id="lensTextPath" d="M 150 208 A 98 98 0 1 1 150.001 208" fill="none"/>
+        <text font-size="8" fill="#6B6258" font-family="'Cormorant Garamond', serif" letter-spacing="5">
+          <textPath href="#lensTextPath" startOffset="5%">JUYEON · STORY &amp; DRAWING · 2026 · f/1.8 · 35mm · ∞</textPath>
+        </text>
+
+        <!-- ── 우측 컨트롤 패널 ── -->
+        <!-- 메인 컨트롤 패드 -->
+        <rect x="378" y="148" width="88" height="80" rx="8" fill="#1C1915" stroke="#3A3428" stroke-width="1"/>
+        <!-- 멀티 셀렉터 (십자 패드) -->
+        <circle cx="422" cy="188" r="22" fill="#252220" stroke="#3E3830" stroke-width="1"/>
+        <circle cx="422" cy="188" r="17" fill="#1E1C18"/>
+        <!-- 십자 방향키 -->
+        <rect x="419" y="168" width="6" height="10" rx="2" fill="#3A3530"/>
+        <rect x="419" y="198" width="6" height="10" rx="2" fill="#3A3530"/>
+        <rect x="402" y="185" width="10" height="6" rx="2" fill="#3A3530"/>
+        <rect x="432" y="185" width="10" height="6" rx="2" fill="#3A3530"/>
+        <!-- 가운데 OK 버튼 -->
+        <circle cx="422" cy="188" r="8" fill="#2A2724" stroke="#4A4538" stroke-width="1"/>
+        <text x="422" y="191.5" text-anchor="middle" font-size="5.5" fill="#6B6358" font-family="sans-serif">OK</text>
+
+        <!-- 작은 기능 버튼들 -->
+        <circle cx="386" cy="152" r="6" fill="#252220" stroke="#3A3530" stroke-width="0.8"/>
+        <circle cx="402" cy="148" r="5" fill="#252220" stroke="#3A3530" stroke-width="0.8"/>
+        <circle cx="440" cy="148" r="5" fill="#252220" stroke="#3A3530" stroke-width="0.8"/>
+        <circle cx="458" cy="152" r="6" fill="#252220" stroke="#3A3530" stroke-width="0.8"/>
+        <!-- AE-L 버튼 -->
+        <rect x="456" y="162" width="22" height="10" rx="3" fill="#252220" stroke="#3A3530" stroke-width="0.8"/>
+        <text x="467" y="169.5" text-anchor="middle" font-size="4.5" fill="#5A5248" font-family="sans-serif">AE-L</text>
+
+        <!-- ── LCD 패널 (우상단) ── -->
+        <rect x="340" y="98" width="58" height="36" rx="4" fill="#0A1A0F" stroke="#2E3A28" stroke-width="1"/>
+        <!-- LCD 반사광 -->
+        <rect x="341" y="99" width="56" height="8" rx="2" fill="rgba(80,180,80,0.04)"/>
+        <!-- 숫자들 -->
+        <text x="368" y="115" text-anchor="middle" font-size="9" fill="#3A8A3A" font-family="monospace">1/125</text>
+        <text x="368" y="127" text-anchor="middle" font-size="7" fill="#2A6A2A" font-family="monospace">f1.8  ISO200</text>
+
+        <!-- ── 스트랩 러그 ── -->
+        <rect x="62" y="98" width="10" height="20" rx="3" fill="#181512" stroke="#2E2924" stroke-width="1"/>
+        <rect x="64" y="102" width="6" height="12" rx="2" fill="#252220"/>
+        <rect x="456" y="98" width="10" height="20" rx="3" fill="#181512" stroke="#2E2924" stroke-width="1"/>
+        <rect x="458" y="102" width="6" height="12" rx="2" fill="#252220"/>
+
+        <!-- ── 하단 삼각대 나사 구멍 ── -->
+        <circle cx="248" cy="316" r="5" fill="#101010" stroke="#2E2924" stroke-width="1"/>
+        <circle cx="248" cy="316" r="2.5" fill="#080808" stroke="#252220" stroke-width="0.5"/>
+
+        <!-- ── 메모리카드 슬롯 (우측면) ── -->
+        <rect x="460" y="200" width="8" height="30" rx="2" fill="#121010" stroke="#2A2520" stroke-width="0.8"/>
+        <rect x="462" y="208" width="4" height="14" rx="1" fill="#0A0908"/>
+      </svg>
+
+      <!-- 카메라 아래 힌트 -->
+      <div style="
+        text-align:center;
+        margin-top: 20px;
+        font-family: 'Gowun Batang', 'Noto Serif KR', serif;
+        font-size: clamp(13px, 2vw, 17px);
+        letter-spacing: 0.22em;
+        color: #7A7068;
+        animation: ciPulse 2.4s ease-in-out 1.8s infinite;
+        opacity: 0;
+        animation-fill-mode: forwards;
+      ">
+        ✦ &nbsp;셔터를 눌러 입장하세요&nbsp; ✦
+      </div>
+    </div>
+
+    <!-- 플래시 오버레이 -->
+    <div id="flashOverlay" style="
+      position: fixed;
+      inset: 0;
+      background: white;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10001;
+    "></div>
+  </div>
+
+  <style>
+    @keyframes ciCameraAppear {
+      to { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    @keyframes ciHintFade {
+      to { opacity: 1; }
+    }
+    @keyframes ciPulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.03); }
+    }
+    @keyframes shutterPress {
+      0%   { transform: scaleY(1); }
+      25%  { transform: scaleY(0.75); }
+      55%  { transform: scaleY(1.08); }
+      80%  { transform: scaleY(0.96); }
+      100% { transform: scaleY(1); }
+    }
+    @keyframes cameraShake {
+      0%   { transform: translate(0,0) rotate(0deg); }
+      15%  { transform: translate(-3px,2px) rotate(-0.5deg); }
+      30%  { transform: translate(3px,-2px) rotate(0.4deg); }
+      50%  { transform: translate(-2px,1px) rotate(-0.3deg); }
+      70%  { transform: translate(2px,-1px) rotate(0.2deg); }
+      100% { transform: translate(0,0) rotate(0deg); }
+    }
+    #cameraBody:hover #shutterBtn {
+      fill: #E07A55;
+      transition: fill 0.2s;
+    }
+  </style>
+
+  <script>
+    // 처음 로드 시 스크롤 잠금
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+
+    function triggerShutter() {
+      const intro  = document.getElementById('cameraIntro');
+      const flash  = document.getElementById('flashOverlay');
+      const camDiv = document.getElementById('cameraBody');
+
+      if (intro.dataset.fired) return;
+      intro.dataset.fired = 'true';
+
+      // 셔터 버튼 눌림
+      const shutterBtn = document.getElementById('shutterBtn');
+      shutterBtn.style.animation = 'shutterPress 0.22s ease-out forwards';
+
+      // 카메라 흔들림
+      camDiv.style.animation = 'cameraShake 0.35s ease-out forwards';
+
+      // 셔터 소리 (Web Audio API — 짤깍)
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        // 1차 충격 (기계적 클릭)
+        const makeClick = (startTime, dur, vol) => {
+          const buf  = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate);
+          const data = buf.getChannelData(0);
+          for (let i = 0; i < data.length; i++) {
+            data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * dur * 0.3));
+          }
+          const src  = ctx.createBufferSource();
+          const gain = ctx.createGain();
+          src.buffer = buf;
+          gain.gain.setValueAtTime(vol, startTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, startTime + dur);
+          src.connect(gain); gain.connect(ctx.destination);
+          src.start(startTime);
+        };
+        makeClick(ctx.currentTime,       0.055, 0.7);  // 첫 번째 짤
+        makeClick(ctx.currentTime + 0.08, 0.04, 0.4);  // 두 번째 깍
+      } catch(e) {}
+
+      // 플래시 — 순백 번쩍 후 천천히 사라짐
+      setTimeout(() => {
+        // 빠르게 흰색으로
+        flash.style.transition = 'opacity 0.05s ease-out';
+        flash.style.opacity = '1';
+        flash.style.pointerEvents = 'all';
+
+        setTimeout(() => {
+          // 흰색에서 서서히 포트폴리오로 (1.6초에 걸쳐 천천히)
+          flash.style.transition = 'opacity 1.6s cubic-bezier(0.4,0,0.2,1)';
+          flash.style.opacity = '0';
+
+          // 카메라 인트로 오버레이도 함께 페이드아웃
+          intro.style.transition = 'opacity 0.6s ease 0.3s';
+          intro.style.opacity = '0';
+
+          // 완전히 사라진 후 DOM 정리
+          setTimeout(() => {
+            intro.style.display = 'none';
+            flash.style.display = 'none';
+            document.documentElement.style.overflow = '';
+            document.body.style.overflow = '';
+          }, 2200);
+        }, 180);  // 흰색 유지 시간 (ms)
+      }, 200);    // 셔터 누른 뒤 플래시까지 딜레이
+    }
+  </script>
+
+  <!-- ==============================================================
+       0. 배경 질감 (SVG Noise Overlay)
+       ============================================================== -->
+  <svg class="pointer-events-none fixed inset-0 z-50 h-full w-full opacity-[0.033]" xmlns="http://www.w3.org/2000/svg">
+    <filter id="paper-noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#paper-noise)" />
+  </svg>
+
+  <!-- ==============================================================
+       시그니처: 화면 좌측을 관통하는 연필선 (Pencil Journey SVG)
+       ============================================================== -->
+  <svg id="pencilLineSvg" class="pointer-events-none absolute left-0 top-0 w-full h-full z-20 overflow-visible opacity-45 hidden md:block" aria-hidden="true">
+    <path id="pencilPath" d="M 40 400 L 40 1000" fill="none" stroke="#282722" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+
+  <!-- ==============================================================
+       화면 우측 고정: 책갈피 리본 & 읽기 진행률 (Folio Ribbon)
+       ============================================================== -->
+  <aside class="fixed right-6 lg:right-12 top-0 z-40 pointer-events-none flex flex-col items-center">
+    <div class="w-8 bg-olive text-paper-soft shadow-sm relative flex flex-col items-center justify-between pb-3 pt-3 transition-all duration-300" style="height: 110px;">
+      <span class="text-[9px] font-en uppercase tracking-[0.25em] rotate-90 origin-center whitespace-nowrap opacity-90 mt-2">Folio</span>
+      <span id="folioPageIndicator" class="text-[12px] font-mono font-semibold tracking-wider">p.01</span>
+      <div class="absolute -bottom-2.5 left-0 ribbon-tail"></div>
+    </div>
+  </aside>
+
+  <!-- 모바일 상단 진행률 바 -->
+  <div class="fixed top-0 left-0 w-full h-[3px] bg-line-border/40 z-50 md:hidden">
+    <div id="mobileProgressBar" class="h-full bg-olive w-0 transition-all duration-150"></div>
+  </div>
+
+  <!-- ==============================================================
+       섹션 01: 고정형 미니 내비게이션
+       ============================================================== -->
+  <header id="mainNav" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 py-3.5 px-6 lg:px-12 bg-paper/80 backdrop-blur-md border-b border-transparent">
+    <div class="max-w-[1240px] mx-auto flex items-center justify-between">
+      <!-- 로고 -->
+      <a href="#hero" class="flex items-center gap-3 group text-ink hover:text-rust transition-colors">
+        <span class="font-en text-sm tracking-[0.22em] font-semibold uppercase">JY / STORY & DRAWING</span>
+        <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-olive/50"></span>
+        <span class="hidden sm:inline-block text-xs text-ink-mute font-serif tracking-normal">선(線)이 걷는 이야기책</span>
+      </a>
+
+      <!-- 데스크톱 메뉴 -->
+      <nav class="hidden md:flex items-center gap-7 text-xs font-en tracking-[0.18em] font-medium text-ink-mute">
+        <a href="#about" class="nav-link hover:text-ink transition-colors py-1 relative">ABOUT</a>
+        <a href="#project" class="nav-link hover:text-ink transition-colors py-1 relative">PROJECT</a>
+        <a href="#planning" class="nav-link hover:text-ink transition-colors py-1 relative">PLANNING</a>
+        <a href="#comic" class="nav-link hover:text-ink transition-colors py-1 relative">COMIC</a>
+        <a href="#book-section" class="nav-link hover:text-ink transition-colors py-1 relative font-semibold text-rust">✦ STORYBOOK</a>
+        <a href="#other-works" class="nav-link hover:text-ink transition-colors py-1 relative">OTHER WORKS</a>
+        <a href="#strength" class="nav-link hover:text-ink transition-colors py-1 relative">STRENGTH</a>
+        <a href="#contact" class="nav-link hover:text-ink transition-colors py-1 relative">CONTACT</a>
+      </nav>
+
+      <!-- 모바일 햄버거 토글 -->
+      <button id="mobileMenuBtn" class="md:hidden flex items-center text-ink p-1.5 focus:outline-none" aria-label="메뉴 열기" aria-expanded="false">
+        <span class="material-symbols-outlined text-2xl">menu</span>
+      </button>
+    </div>
+
+    <!-- 모바일 드롭다운 메뉴 -->
+    <div id="mobileMenu" class="hidden md:hidden px-6 pt-4 pb-6 bg-paper border-b border-line-border/80 shadow-lg">
+      <div class="flex flex-col gap-4 text-sm font-serif">
+        <a href="#about" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">ABOUT (작가 소개)</a>
+        <a href="#project" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">PROJECT (작품 개요)</a>
+        <a href="#planning" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">PLANNING (기획 및 캐릭터)</a>
+        <a href="#comic" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">COMIC (원고 읽기)</a>
+        <a href="#book-section" class="mobile-link text-rust font-semibold py-1 border-b border-line-border/40">✦ STORYBOOK (3D 책 넘겨보기)</a>
+        <a href="#other-works" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">OTHER WORKS (그 외 작업물)</a>
+        <a href="#strength" class="mobile-link text-ink hover:text-rust py-1 border-b border-line-border/40">STRENGTH (강점)</a>
+        <a href="#contact" class="mobile-link text-ink hover:text-rust py-1">CONTACT (연락처)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full" style="position:relative;z-index:1;">
+
+    <!-- ==============================================================
+         섹션 02: 히어로 (표지) / p.01
+         ============================================================== -->
+    <section id="hero" class="min-h-screen pt-28 pb-20 px-6 lg:px-12 flex flex-col justify-center relative scroll-mt-10" data-page="p.01">
+      <div class="max-w-[1240px] mx-auto w-full">
+        <!-- 상단 러닝헤드 & 쪽번호 -->
+        <div class="flex items-center justify-between pb-6 border-b border-line-border/70 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.24em] text-olive uppercase font-semibold">2026 / ARTIST PORTFOLIO</span>
+          <div class="flex items-center gap-3 text-xs font-serif text-ink-mute">
+            <span class="tracking-widest uppercase">Chapter 00</span>
+            <span class="font-bold text-ink">p.01</span>
+          </div>
+        </div>
+
+        <!-- 메인 그리드 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center mt-12 lg:mt-16">
+          <!-- 좌측 텍스트 -->
+          <div class="lg:col-span-7 flex flex-col items-start reveal-on-scroll">
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-paper-soft border border-line-border/60 rounded-full text-xs text-ink-mute font-en tracking-wider mb-6">
+              <span class="w-2 h-2 rounded-full bg-olive"></span>
+              <span>Webtoon Artist &amp; Story Creator</span>
+            </div>
+
+            <h1 class="font-title text-5xl sm:text-7xl lg:text-8xl text-ink font-bold leading-[1.12] tracking-tight mb-8">
+              꿈을 향해,<br />
+              <span class="inline-block pl-6 sm:pl-16 text-ink">한 장면씩<span class="text-rust">.</span></span>
+            </h1>
+
+            <p class="font-body text-base sm:text-lg text-ink-mute max-w-xl leading-relaxed mb-10">
+              따뜻한 성장 서사와 동화적 이미지로, 꿈을 향해 나아가는 마음을 그립니다.<br class="hidden sm:inline" />
+              연필 선 하나가 지나간 자리에 감정이 머물고 종이 위로 소년의 여정이 자라납니다.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-6">
+              <a href="#project" class="group inline-flex items-center gap-3 bg-ink text-paper px-7 py-3.5 rounded text-xs font-en tracking-[0.2em] uppercase font-semibold hover:bg-olive transition-colors">
+                <span>작품 보러 가기</span>
+                <span class="material-symbols-outlined text-base transition-transform group-hover:translate-y-1">arrow_downward</span>
+              </a>
+
+              <div class="flex flex-col border-l border-line-border pl-5">
+                <span class="font-title text-xl font-bold text-ink">이주연</span>
+                <span class="font-en text-xs text-ink-mute tracking-wider">Webtoon Artist / Story Creator</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측 히어로 이미지 (유 선 연필 스케치) -->
+          <div class="lg:col-span-5 relative reveal-on-scroll">
+            <!-- 마스킹 테이프 상단 우측 -->
+            <div class="absolute -top-3.5 right-10 w-24 h-6 masking-tape rotate-2 z-20 pointer-events-none"></div>
+            <!-- 마스킹 테이프 하단 좌측 -->
+            <div class="absolute -bottom-3 left-8 w-28 h-6 masking-tape -rotate-3 z-20 pointer-events-none"></div>
+
+            <div class="paper-frame p-4 sm:p-5 rounded-sm relative z-10 transition-transform hover:scale-[1.01] duration-500 cursor-pointer" onclick="openLightbox('./media/page_comic/1.png', '《미답(未踏)의 인어》 메인 표지 및 기획 아트워크')">
+              <div class="overflow-hidden bg-[#ECE8DF] aspect-[4/3] sm:aspect-[1/1] relative flex items-center justify-center">
+                <img src="./media/page_comic/1.png" alt="《미답(未踏)의 인어》 메인 표지 아트워크" class="w-full h-full object-contain filter contrast-[105%]" loading="eager" fetchpriority="high" />
+                <div class="absolute bottom-3 left-3 bg-paper/95 px-3 py-1 text-[11px] font-en tracking-wider text-ink-mute border border-line-border/60">
+                  ORIGINAL PENCIL ARTWORK / 《미답(未踏)의 인어》
+                </div>
+              </div>
+              <div class="mt-4 flex items-center justify-between text-xs text-ink-mute font-serif">
+                <span class="font-hand text-lg text-rust">"세상 끝으로 떠난 소년, 선."</span>
+                <span class="font-en">Folio No. 01</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 섹션 구분선 및 원 모티프 -->
+        <div class="relative w-full mt-24 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 03: ABOUT ME (속표지 / 작가의 말) / p.02
+         ============================================================== -->
+    <section id="about" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.02">
+      <div class="max-w-[1240px] mx-auto">
+        <!-- 러닝헤드 -->
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">ABOUT ME</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.02</span>
+        </div>
+
+        <!-- 2열 그리드: 좌측 소개글, 우측 도서 서지 카드 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+          <!-- 좌측: 소개문 & 드롭캡 -->
+          <div class="lg:col-span-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-8">
+                이야기로 전하는 따뜻한 응원
+              </h2>
+              <div class="text-ink text-base sm:text-lg leading-relaxed font-body drop-cap space-y-4">
+                <p>
+                  안녕하세요. 따뜻한 성장 서사와 판타지 감성을 담아내는 창작자 <strong>이주연</strong>입니다. 인물의 깊은 감정과 꿈을 향해 나아가는 과정을 동화적인 이미지로 표현하는 데 깊은 관심을 가지고 있습니다.
+                </p>
+                <p class="text-ink-mute text-base leading-relaxed">
+                  연필 끝에서 피어나는 소박하지만 단단한 선으로, 지친 일상 속 독자들에게 작은 위로와 묵직한 응원이 되는 이야기를 만들어가고자 합니다.
+                </p>
+              </div>
+            </div>
+
+            <!-- 감성 키워드 태그 -->
+            <div class="mt-8 pt-6 border-t border-line-border/50 flex flex-wrap gap-2 text-xs font-serif text-ink-mute">
+              <span class="px-3 py-1 bg-paper-soft border border-line-border/80 rounded-sm">#성장물</span>
+              <span class="px-3 py-1 bg-paper-soft border border-line-border/80 rounded-sm">#판타지</span>
+              <span class="px-3 py-1 bg-paper-soft border border-line-border/80 rounded-sm">#감성연출</span>
+              <span class="px-3 py-1 bg-paper-soft border border-line-border/80 rounded-sm">#동화적세계관</span>
+            </div>
+          </div>
+
+          <!-- 우측: 도서 서지 정보 스타일 카드 (Profile Card) -->
+          <div class="lg:col-span-5 reveal-on-scroll">
+            <div class="paper-frame p-6 sm:p-8 rounded-sm relative">
+              <div class="flex items-center justify-between pb-4 border-b border-line-border">
+                <span class="font-en text-xs tracking-[0.2em] text-rust uppercase font-semibold">CREATOR PROFILE</span>
+                <span class="font-en text-[11px] text-ink-mute uppercase">SPECIFICATION</span>
+              </div>
+
+              <div class="divide-y divide-line-border/50 text-sm">
+                <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                  <span class="text-ink-mute font-serif">전공</span>
+                  <span class="font-medium text-ink">정화예술대학교 웹툰애니메이션전공</span>
+                </div>
+                <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                  <span class="text-ink-mute font-serif">관심 분야</span>
+                  <span class="font-medium text-ink">성장 서사, 판타지, 동화적 연출</span>
+                </div>
+                <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1">
+                  <span class="text-ink-mute font-serif">가능 업무 (CAPABILITIES)</span>
+                  <span class="font-medium text-ink">스토리 기획 · 콘티 제작 · 캐릭터 디자인 · 채색</span>
+                </div>
+                <div class="py-3.5 flex flex-col sm:flex-row sm:justify-between gap-1 items-start sm:items-center">
+                  <span class="text-ink-mute font-serif">사용 툴 (TOOLS)</span>
+                  <div class="flex flex-col gap-1 text-xs">
+                    <span class="text-ink font-medium">Clip Studio Paint <span class="text-olive">★★★★★</span></span>
+                    <span class="text-ink font-medium">SketchUp <span class="text-olive">★★★★☆</span></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-line-border/50 flex items-center justify-between text-[11px] text-ink-mute font-serif">
+                <span>기록자: 이주연</span>
+                <span class="font-en">2026 AI DIGITAL PORTFOLIO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 하단 파노라마 띠: 언덕길 스케치 (image2.png) -->
+        <div class="w-full relative mt-8 reveal-on-scroll">
+          <div class="paper-frame p-2 sm:p-3 overflow-hidden rounded-sm cursor-pointer" onclick="openLightbox('./media/image2.png', '또 걸어서 마침내 / 원고 속 장면')">
+            <img src="./media/image2.png" alt="원고 속 파노라마 장면: 또 걸어서 마침내" class="w-full h-32 sm:h-44 object-cover object-center filter contrast-[105%]" loading="lazy" />
+          </div>
+          <div class="flex justify-between items-center mt-2 px-1 text-xs text-ink-mute font-serif">
+            <span class="font-hand text-base text-ink">"또 걸어서... 마침내"</span>
+            <span class="font-en text-[11px]">JOURNEY STRIP / SCENE 02</span>
+          </div>
+        </div>
+
+        <!-- 섹션 구분선 -->
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 04: PORTFOLIO INDEX (차례) / p.03
+         ============================================================== -->
+    <section id="index" class="py-20 px-6 lg:px-12 relative scroll-mt-14" data-page="p.03">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">PORTFOLIO INDEX</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.03</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 reveal-on-scroll">
+            <span class="font-en text-xs text-rust uppercase tracking-[0.2em] font-semibold block mb-3">TABLE OF CONTENTS</span>
+            <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-6">
+              한 소년의 꿈에서,<br />하나의 이야기로
+            </h2>
+            <p class="font-body text-ink-mute text-base leading-relaxed mb-8">
+              꿈을 찾아 떠나는 소년 선의 여정을 따라가며, 이야기의 기획부터 세계관, 캐릭터, 실제 만화 원고와 제작 과정까지 한 권의 책처럼 살펴봅니다.
+            </p>
+
+            <!-- 여정 키워드 징검다리 뱃지 -->
+            <div class="p-4 bg-paper-soft border border-line-border/70 rounded-sm">
+              <span class="text-xs font-en text-ink-mute uppercase tracking-wider block mb-2">Narrative Arc / 서사 구조</span>
+              <div class="flex items-center justify-between text-xs sm:text-sm font-title font-semibold text-ink">
+                <span>꿈</span>
+                <span class="text-olive">→</span>
+                <span>도전</span>
+                <span class="text-olive">→</span>
+                <span>시련</span>
+                <span class="text-olive">→</span>
+                <span>성장</span>
+                <span class="text-olive">→</span>
+                <span class="text-rust">발견</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 차례 리스트 (책의 목차 점선 리더 형식) -->
+          <div class="lg:col-span-7 reveal-on-scroll">
+            <div class="paper-frame p-6 sm:p-10 rounded-sm">
+              <ul class="space-y-6 font-serif">
+                <li>
+                  <a href="#project" class="group flex items-baseline justify-between py-1 text-ink hover:text-rust transition-colors">
+                    <span class="font-en font-bold text-lg text-olive group-hover:text-rust transition-colors w-10">01</span>
+                    <span class="font-title text-lg font-bold">PROJECT OVERVIEW</span>
+                    <span class="dotted-leader"></span>
+                    <span class="text-xs text-ink-mute font-body">작품 기획과 세계관</span>
+                    <span class="font-en text-xs text-ink-mute ml-3">p.04–08</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#comic" class="group flex items-baseline justify-between py-1 text-ink hover:text-rust transition-colors">
+                    <span class="font-en font-bold text-lg text-olive group-hover:text-rust transition-colors w-10">02</span>
+                    <span class="font-title text-lg font-bold">FINAL COMIC</span>
+                    <span class="dotted-leader"></span>
+                    <span class="text-xs text-ink-mute font-body">실제 원고 01~16 읽기</span>
+                    <span class="font-en text-xs text-ink-mute ml-3">p.09–14</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#process" class="group flex items-baseline justify-between py-1 text-ink hover:text-rust transition-colors">
+                    <span class="font-en font-bold text-lg text-olive group-hover:text-rust transition-colors w-10">03</span>
+                    <span class="font-title text-lg font-bold">PRODUCTION PROCESS</span>
+                    <span class="dotted-leader"></span>
+                    <span class="text-xs text-ink-mute font-body">스케치에서 완성까지</span>
+                    <span class="font-en text-xs text-ink-mute ml-3">p.15</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#other-works" class="group flex items-baseline justify-between py-1 text-ink hover:text-rust transition-colors">
+                    <span class="font-en font-bold text-lg text-olive group-hover:text-rust transition-colors w-10">04</span>
+                    <span class="font-title text-lg font-bold">OTHER WORKS</span>
+                    <span class="dotted-leader"></span>
+                    <span class="text-xs text-ink-mute font-body">『신기 하신가요?』 컬러 웹툰</span>
+                    <span class="font-en text-xs text-ink-mute ml-3">p.16</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#strength" class="group flex items-baseline justify-between py-1 text-ink hover:text-rust transition-colors">
+                    <span class="font-en font-bold text-lg text-olive group-hover:text-rust transition-colors w-10">05</span>
+                    <span class="font-title text-lg font-bold">STRENGTH &amp; CONTACT</span>
+                    <span class="dotted-leader"></span>
+                    <span class="text-xs text-ink-mute font-body">역량 및 다음 이야기</span>
+                    <span class="font-en text-xs text-ink-mute ml-3">p.17–18</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 05: PROJECT OVERVIEW (제1장) / p.04-05
+         ============================================================== -->
+    <section id="project" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.04">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <div class="flex items-center gap-4">
+            <span class="font-en text-2xl font-bold text-line-border">01</span>
+            <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">PROJECT OVERVIEW</span>
+          </div>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.04–05</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- 좌측: 작품 소개 및 로그라인 -->
+          <div class="lg:col-span-5 reveal-on-scroll">
+            <span class="font-serif text-xs text-rust font-semibold tracking-wider uppercase block mb-2">성장 · 드라마 · 판타지</span>
+            <h2 class="font-title text-4xl sm:text-5xl text-ink font-bold mb-6">
+              미답(未踏)의 인어
+            </h2>
+
+            <div class="space-y-5 text-ink font-body">
+              <div class="p-5 bg-paper-soft border-l-2 border-rust rounded-r-sm">
+                <span class="text-xs font-en text-rust uppercase tracking-widest block mb-1.5 font-bold">LOGLINE</span>
+                <p class="text-base sm:text-lg font-serif font-medium leading-snug text-ink">
+                  "모두가 인어는 없다 말하는데, 선은 카메라 하나만을 들고 인어를 찾아 세상 끝으로 간다."
+                </p>
+              </div>
+
+              <div>
+                <span class="text-xs font-en text-olive uppercase tracking-widest block mb-1 font-bold">SYNOPSIS</span>
+                <p class="text-xs sm:text-sm text-ink-mute font-serif leading-relaxed">
+                  사진을 찍는 게 취미인 주인공 유 선. 책에 담긴 인어를 만나고 싶지만 주변은 부정할 뿐이었다. 치기 같은 주장임에도 굽히고 싶지 않았던 선은 자신의 믿음을 증명하기 위해 길을 나서는데...<br />
+                  인어를 찾아가는 과정에서 낯설고 두려운 길을 지날수록 목표에 대한 열정이 더욱 드러나고, 두려움을 다시 보게 되는 순간 자신이 그토록 좇아온 것과 마주하게 된다.
+                </p>
+              </div>
+
+              <div class="pt-2 border-t border-line-border/50">
+                <span class="text-xs font-en text-ink-mute uppercase tracking-widest block mb-1 font-bold">INTENTION</span>
+                <p class="text-xs sm:text-sm text-ink-mute font-serif leading-relaxed">
+                  꿈을 이루기 위해 노력하는 사람의 모습을 따뜻하고 동화적인 비유로 표현하고자 했다. 현실에서 마주하는 부정적인 시선 속에서도 끝까지 꿈을 향해 나아가는 과정 속의 열정과 두려움을 담아내고, 이 작품을 통해 꿈을 좇는 이들에게 작지만 따뜻한 응원을 전하고 싶었다.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측: 원고 속 주요 장면 (고화질 기획 아트워크 1.png & 첫 장면) -->
+          <div class="lg:col-span-7 flex flex-col gap-4 reveal-on-scroll">
+            <div class="paper-frame p-3 rounded-sm overflow-hidden cursor-pointer" onclick="openLightbox('./media/page_comic/1.png', '《미답(未踏)의 인어》 공식 표지 및 기획 아트')">
+              <img src="./media/page_comic/1.png" alt="《미답(未踏)의 인어》 공식 표지 및 기획 아트" class="w-full h-auto object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+
+            <div class="flex items-center justify-between px-1 text-xs text-ink-mute font-serif">
+              <span>《미답(未踏)의 인어》 오리지널 기획서 및 표지 아트워크</span>
+              <span class="font-en text-[11px]">OFFICIAL COVER &amp; PLAN</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 06: PLANNING (기획 의도 · 징검다리 타임라인) / p.05
+         ============================================================== -->
+    <section id="planning" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.05">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">PLANNING &amp; NARRATIVE</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.05</span>
+        </div>
+
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal-on-scroll">
+          <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-4">
+            결과보다, 꿈을 향해 나아가는 과정
+          </h2>
+          <p class="font-body text-base text-ink-mute leading-relaxed">
+            따뜻한 동화적 이미지와 비유로 꿈을 향해 나아가는 과정과 마음가짐을 표현합니다.<br />
+            결과보다 과정에 집중하며, 독자에게 작은 응원을 전하고자 합니다.
+          </p>
+        </div>
+
+        <!-- 징검다리 5단계 타임라인 (홀수/짝수 엇갈림 리듬 + 컷 배치) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-6 lg:gap-4 relative reveal-on-scroll">
+          <!-- 1. 꿈 -->
+          <div class="flex flex-col items-center text-center group cursor-pointer" onclick="openLightbox('./media/image15.png', '기획 단계 1: 꿈')">
+            <div class="paper-frame p-2 rounded-sm w-full max-w-[210px] aspect-[3/4] mb-4 overflow-hidden group-hover:border-olive transition-colors">
+              <img src="./media/image15.png" alt="단계 01: 꿈" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <span class="font-en text-xs text-rust font-bold">01</span>
+            <h3 class="font-title text-xl font-bold text-ink mt-1 mb-1">꿈</h3>
+            <p class="text-xs text-ink-mute font-body">인어를 찾고자 하는 마음</p>
+          </div>
+
+          <!-- 2. 도전 -->
+          <div class="flex flex-col items-center text-center group cursor-pointer sm:translate-y-6" onclick="openLightbox('./media/image16.png', '기획 단계 2: 도전')">
+            <div class="paper-frame p-2 rounded-sm w-full max-w-[210px] aspect-[3/4] mb-4 overflow-hidden group-hover:border-olive transition-colors">
+              <img src="./media/image16.png" alt="단계 02: 도전" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <span class="font-en text-xs text-olive font-bold">02</span>
+            <h3 class="font-title text-xl font-bold text-ink mt-1 mb-1">도전</h3>
+            <p class="text-xs text-ink-mute font-body">익숙한 곳을 떠나 여정 시작</p>
+          </div>
+
+          <!-- 3. 시련 -->
+          <div class="flex flex-col items-center text-center group cursor-pointer" onclick="openLightbox('./media/image17.png', '기획 단계 3: 시련')">
+            <div class="paper-frame p-2 rounded-sm w-full max-w-[210px] aspect-[3/4] mb-4 overflow-hidden group-hover:border-olive transition-colors">
+              <img src="./media/image17.png" alt="단계 03: 시련" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <span class="font-en text-xs text-olive font-bold">03</span>
+            <h3 class="font-title text-xl font-bold text-ink mt-1 mb-1">시련</h3>
+            <p class="text-xs text-ink-mute font-body">낯선 세계와 두려움에 직면</p>
+          </div>
+
+          <!-- 4. 성장 -->
+          <div class="flex flex-col items-center text-center group cursor-pointer sm:translate-y-6" onclick="openLightbox('./media/image18.png', '기획 단계 4: 성장')">
+            <div class="paper-frame p-2 rounded-sm w-full max-w-[210px] aspect-[3/4] mb-4 overflow-hidden group-hover:border-olive transition-colors">
+              <img src="./media/image18.png" alt="단계 04: 성장" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <span class="font-en text-xs text-olive font-bold">04</span>
+            <h3 class="font-title text-xl font-bold text-ink mt-1 mb-1">성장</h3>
+            <p class="text-xs text-ink-mute font-body">두려움 너머로 한 걸음 더</p>
+          </div>
+
+          <!-- 5. 발견 -->
+          <div class="flex flex-col items-center text-center group cursor-pointer" onclick="openLightbox('./media/image19.png', '기획 단계 5: 발견')">
+            <div class="paper-frame p-2 rounded-sm w-full max-w-[210px] aspect-[3/4] mb-4 overflow-hidden group-hover:border-rust transition-colors">
+              <img src="./media/image19.png" alt="단계 05: 발견" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <span class="font-en text-xs text-rust font-bold">05</span>
+            <h3 class="font-title text-xl font-bold text-ink mt-1 mb-1">발견</h3>
+            <p class="text-xs text-ink-mute font-body">바다 앞 마침내 이룬 확신</p>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-28 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 07: CHARACTER DESIGN (캐릭터 · 유 선) / p.06
+         ============================================================== -->
+    <section id="character" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.06">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">CHARACTER DESIGN</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.06</span>
+        </div>
+
+        <div class="mb-10 reveal-on-scroll">
+          <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-3">
+            유 선 — 독자와 함께 꿈꾸는 주인공
+          </h2>
+          <p class="font-body text-ink-mute text-base leading-relaxed max-w-2xl">
+            꿈이 많고 호기심이 많은 소년 유 선. 독자의 분신으로서 낯선 세계를 만나며 성장해 나갑니다.
+          </p>
+        </div>
+
+        <!-- 캐릭터 시트 비대칭 콜라주 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- 좌측: 메인 초기 캐릭터 시트 (3D 플립 카드) -->
+          <div class="lg:col-span-6 reveal-on-scroll">
+            <div id="charFlipCard" class="flip-card-wrapper w-full cursor-pointer group" onclick="toggleCardFlip(this, event)">
+              <div class="flip-card-inner">
+                <!-- 앞면: 고화질 캐릭터 시트 전편 (10.png) -->
+                <div class="flip-card-front paper-frame p-4 rounded-sm relative">
+                  <!-- 플립 안내 뱃지 버튼 -->
+                  <button type="button" class="absolute top-6 right-6 z-20 bg-paper/95 hover:bg-paper text-ink px-2.5 py-1 rounded-full text-[11px] font-serif border border-line-border/80 shadow-sm flex items-center gap-1 transition-all group-hover:scale-105" title="카드 뒤집기">
+                    <span class="material-symbols-outlined text-xs text-rust">flip_camera_android</span>
+                    <span>인물 설정 메모 ↻</span>
+                  </button>
+
+                  <div class="overflow-hidden bg-[#ECE8DF] aspect-[4/3] sm:aspect-[4/5] flex items-center justify-center relative">
+                    <img src="./media/page_comic/10.png" alt="《미답(未踏)의 인어》 공식 캐릭터 시트 (유 선, 홍시아, 농부 아저씨)" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+                    <!-- 라이트박스 열기 버튼 (하단) -->
+                    <button type="button" onclick="event.stopPropagation(); openLightbox('./media/page_comic/10.png', '《미답(未踏)의 인어》 공식 캐릭터 시트 (유 선, 홍시아, 농부 아저씨)')" class="absolute bottom-3 right-3 bg-ink/75 hover:bg-ink text-paper text-[10px] px-2 py-1 rounded font-serif opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+                      <span class="material-symbols-outlined text-xs">zoom_in</span>
+                      <span>원문 확대보기</span>
+                    </button>
+                  </div>
+                  <div class="mt-4 flex items-center justify-between text-xs text-ink-mute font-serif">
+                    <span class="font-hand text-lg text-ink">공식 캐릭터 설정 시트</span>
+                    <span class="font-en text-[11px] text-rust flex items-center gap-1">
+                      <span>CLICK TO FLIP</span>
+                      <span class="material-symbols-outlined text-xs">sync</span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- 뒷면: 작가의 작업 노트 & 세부 설정 메모 스케치북 -->
+                <div class="flip-card-back p-6 rounded-sm flex flex-col justify-between overflow-hidden relative">
+                  <!-- 마스킹 테이프 장식 -->
+                  <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-28 h-6 masking-tape rotate-1 z-10 pointer-events-none"></div>
+
+                  <div class="space-y-4 pt-4">
+                    <div class="flex items-center justify-between border-b border-line-border pb-2">
+                      <span class="font-en text-xs tracking-widest text-rust uppercase font-semibold">CHARACTER PROFILE</span>
+                      <span class="text-xs font-serif text-ink-mute">주요 인물 3인 프로필</span>
+                    </div>
+
+                    <div class="space-y-3 text-xs sm:text-sm font-serif text-ink leading-relaxed">
+                      <div class="p-2.5 bg-paper rounded border border-line-border/50">
+                        <span class="font-bold text-rust">✦ 유 선 (남, 8세, 120cm)</span>
+                        <p class="text-ink-mute text-xs mt-0.5">
+                          주인공. 소심하지만 자신의 의견은 확고한 편. 사진 찍는 것이 취미로 자신이 봤던 것을 보여주기 위해 항상 카메라를 챙겨 다닌다.
+                        </p>
+                      </div>
+
+                      <div class="p-2.5 bg-paper rounded border border-line-border/50">
+                        <span class="font-bold text-olive">✦ 홍시아 (여, 8세, 125cm)</span>
+                        <p class="text-ink-mute text-xs mt-0.5">
+                          선의의 단짝 친구. 선이가 찍어오는 사진들을 같이 보는 것을 좋아하며 언제나 곁에서 힘이 되어준다.
+                        </p>
+                      </div>
+
+                      <div class="p-2.5 bg-paper rounded border border-line-border/50">
+                        <span class="font-bold text-ink">✦ 농부 아저씨 (남, 48세, 170cm)</span>
+                        <p class="text-ink-mute text-xs mt-0.5">
+                          선이가 인어를 만나러 가던 중 도움을 주는 사람. 원래 바다에서 사는 것이 목표였으나 검은 산의 두려움을 이기지 못하고 결국 마을에서 농장일을 하며 살아간다.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pt-4 border-t border-line-border/60 flex items-center justify-between text-xs font-serif text-ink-mute">
+                    <span class="font-hand text-lg text-olive">《미답(未踏)의 인어》 설정집</span>
+                    <span class="text-rust flex items-center gap-1">
+                      <span>다시 시트 보기 ↻</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측: 캐릭터 상세 클로즈업 카드 -->
+          <div class="lg:col-span-6 flex flex-col gap-6 reveal-on-scroll">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- 유 선 클로즈업 -->
+              <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/page_comic/p01.png', '유 선 & 홍시아')">
+                <div class="overflow-hidden aspect-[16/10] bg-[#ECE8DF] flex items-center justify-center">
+                  <img src="./media/page_comic/p01.png" alt="유 선 & 홍시아 첫 만남 장면" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+                </div>
+                <span class="block mt-2 text-xs text-ink-mute font-serif text-center font-medium">유 선 &amp; 홍시아 (원고 01)</span>
+              </div>
+
+              <!-- 농부 아저씨 장면 -->
+              <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/page_comic/p07.png', '농부 아저씨와의 조우')">
+                <div class="overflow-hidden aspect-[16/10] bg-[#ECE8DF] flex items-center justify-center">
+                  <img src="./media/page_comic/p07.png" alt="농부 아저씨와의 조우 장면" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+                </div>
+                <span class="block mt-2 text-xs text-ink-mute font-serif text-center font-medium">농부 아저씨와의 조우 (원고 07)</span>
+              </div>
+            </div>
+
+            <!-- 정면/측면 전신 원본 시트 (10.png) -->
+            <div class="paper-frame p-4 rounded-sm cursor-pointer group" onclick="openLightbox('./media/page_comic/10.png', '주요 인물 턴어라운드 및 설정 전신')">
+              <div class="overflow-hidden aspect-[16/11] bg-[#ECE8DF] flex items-center justify-center">
+                <img src="./media/page_comic/10.png" alt="주요 인물 턴어라운드 및 설정 전신" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <div class="mt-3 flex items-center justify-between text-xs text-ink-mute font-serif">
+                <span class="font-bold text-ink">3인 턴어라운드 &amp; 표정 원본 시트</span>
+                <span class="font-en text-[11px] text-rust font-semibold">CHARACTER SHEET HD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 08: WORLD BUILDING (마을 → 숲 → 산 → 바다) / p.07
+         ============================================================== -->
+    <section id="world" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.07">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">WORLD BUILDING</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.07</span>
+        </div>
+
+        <div class="max-w-2xl mb-12 reveal-on-scroll">
+          <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-3">
+            마을에서 바다까지, 여정의 풍경
+          </h2>
+          <p class="font-body text-ink-mute text-base leading-relaxed">
+            화려한 과장 대신 흑백 연필선의 깊이로 빚어낸 네 곳의 공간. 소년의 발걸음이 머문 자리마다 서로 다른 공기와 이야기가 흐릅니다.
+          </p>
+        </div>
+
+        <!-- 2x2 지그재그 그리드 (마을, 숲, 산, 바다) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal-on-scroll">
+          <!-- 1. 마을 (image24.png) -->
+          <div class="paper-frame p-4 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image24.png', '마을 · 원고 속 배경')">
+            <div class="overflow-hidden aspect-[16/8] bg-[#ECE8DF] mb-3">
+              <img src="./media/image24.png" alt="마을 · 원고 속 배경" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <div class="flex items-center justify-between font-serif">
+              <div class="flex items-baseline gap-2">
+                <span class="font-en text-xs text-rust font-bold">01</span>
+                <span class="font-title text-lg font-bold text-ink">마을</span>
+                <span class="font-en text-xs text-ink-mute uppercase">VILLAGE</span>
+              </div>
+              <span class="text-xs text-ink-mute">원고 속 배경</span>
+            </div>
+          </div>
+
+          <!-- 2. 숲 (image25.png) -->
+          <div class="paper-frame p-4 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image25.png', '숲 · 원고 속 배경')">
+            <div class="overflow-hidden aspect-[16/8] bg-[#ECE8DF] mb-3">
+              <img src="./media/image25.png" alt="숲 · 원고 속 배경" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <div class="flex items-center justify-between font-serif">
+              <div class="flex items-baseline gap-2">
+                <span class="font-en text-xs text-olive font-bold">02</span>
+                <span class="font-title text-lg font-bold text-ink">숲</span>
+                <span class="font-en text-xs text-ink-mute uppercase">FOREST</span>
+              </div>
+              <span class="text-xs text-ink-mute">원고 속 배경</span>
+            </div>
+          </div>
+
+          <!-- 3. 산 (image26.png) -->
+          <div class="paper-frame p-4 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image26.png', '산 · 원고 속 배경')">
+            <div class="overflow-hidden aspect-[16/8] bg-[#ECE8DF] mb-3">
+              <img src="./media/image26.png" alt="산 · 원고 속 배경" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <div class="flex items-center justify-between font-serif">
+              <div class="flex items-baseline gap-2">
+                <span class="font-en text-xs text-olive font-bold">03</span>
+                <span class="font-title text-lg font-bold text-ink">산</span>
+                <span class="font-en text-xs text-ink-mute uppercase">MOUNTAIN</span>
+              </div>
+              <span class="text-xs text-ink-mute">원고 속 배경</span>
+            </div>
+          </div>
+
+          <!-- 4. 바다 (image27.png) -->
+          <div class="paper-frame p-4 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image27.png', '바다 · 원고 속 배경')">
+            <div class="overflow-hidden aspect-[16/8] bg-[#ECE8DF] mb-3">
+              <img src="./media/image27.png" alt="바다 · 원고 속 배경" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+            </div>
+            <div class="flex items-center justify-between font-serif">
+              <div class="flex items-baseline gap-2">
+                <span class="font-en text-xs text-rust font-bold">04</span>
+                <span class="font-title text-lg font-bold text-ink">바다</span>
+                <span class="font-en text-xs text-ink-mute uppercase">SEA</span>
+              </div>
+              <span class="text-xs text-ink-mute">원고 속 배경</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 09: STORYBOARD & PROCESS / p.08, p.15
+         ============================================================== -->
+    <section id="process" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.08">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">STORYBOARD &amp; PROCESS</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.08, p.15</span>
+        </div>
+
+        <!-- 파트 A: 스토리보드 (Before / After 비교) -->
+        <div class="mb-20 reveal-on-scroll">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8">
+            <div>
+              <span class="font-en text-xs text-rust uppercase tracking-wider font-semibold block mb-1">STORYBOARD COMPARISON</span>
+              <h2 class="font-title text-3xl font-bold text-ink">컷 구성과 장면 연결의 기초</h2>
+            </div>
+            <!-- 뒤집어 보기 토글 버튼 -->
+            <button id="toggleFlipBtn" class="mt-4 sm:mt-0 inline-flex items-center gap-2 px-4 py-2 bg-paper-soft border border-line-border rounded text-xs font-serif text-ink hover:border-olive transition-colors">
+              <span class="material-symbols-outlined text-base">sync_alt</span>
+              <span id="flipBtnText">러프 콘티만 크게 보기</span>
+            </button>
+          </div>
+
+          <div id="storyboardContainer" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- 원본 연필 원고 (image28.png) -->
+            <div class="paper-frame p-4 rounded-sm cursor-pointer" onclick="openLightbox('./media/image28.png', '기존 연필 원고')">
+              <span class="text-xs font-serif text-ink-mute block mb-2">기존 연필 원고</span>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] flex items-center justify-center">
+                <img src="./media/image28.png" alt="기존 연필 원고" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+            </div>
+
+            <!-- Before: 러프 콘티 (image30.jpeg) -->
+            <div id="roughBoardCard" class="paper-frame p-4 rounded-sm cursor-pointer" onclick="openLightbox('./media/image30.jpeg', 'Before / 러프 콘티')">
+              <span class="text-xs font-serif text-olive font-semibold block mb-2">Before / 러프 콘티</span>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] flex items-center justify-center">
+                <img src="./media/image30.jpeg" alt="Before / 러프 콘티" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+            </div>
+
+            <!-- After: 완성 원고 (image29.png) -->
+            <div id="finalBoardCard" class="paper-frame p-4 rounded-sm cursor-pointer" onclick="openLightbox('./media/image29.png', 'After / 완성 원고')">
+              <span class="text-xs font-serif text-rust font-semibold block mb-2">After / 완성 원고</span>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] flex items-center justify-center">
+                <img src="./media/image29.png" alt="After / 완성 원고" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 파트 B: 제작 과정 4단계 (스케치 → 선화 → 채색/명암 → 완성) -->
+        <div class="reveal-on-scroll">
+          <div class="mb-8">
+            <span class="font-en text-xs text-olive uppercase tracking-wider font-semibold block mb-1">PRODUCTION PROCESS</span>
+            <h2 class="font-title text-3xl font-bold text-ink">스케치에서 완성까지</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- 01 스케치 (image52.jpeg) -->
+            <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image52.jpeg', '01 스케치')">
+              <div class="flex items-center justify-between pb-2 border-b border-line-border/50 text-xs font-serif mb-3">
+                <span class="font-en font-bold text-olive">01</span>
+                <span class="font-semibold text-ink">스케치 →</span>
+              </div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-2 flex items-center justify-center">
+                <img src="./media/image52.jpeg" alt="01 스케치" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="text-[11px] text-ink-mute font-serif block text-center">기존 연필 원고</span>
+            </div>
+
+            <!-- 02 선화 (image53.jpeg) -->
+            <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image53.jpeg', '02 선화')">
+              <div class="flex items-center justify-between pb-2 border-b border-line-border/50 text-xs font-serif mb-3">
+                <span class="font-en font-bold text-olive">02</span>
+                <span class="font-semibold text-ink">선화 →</span>
+              </div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-2 flex items-center justify-center">
+                <img src="./media/image53.jpeg" alt="02 선화" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="text-[11px] text-ink-mute font-serif block text-center">스케치북 펜선 정리</span>
+            </div>
+
+            <!-- 03 채색 (image54.jpeg) -->
+            <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image54.jpeg', '03 채색/명암')">
+              <div class="flex items-center justify-between pb-2 border-b border-line-border/50 text-xs font-serif mb-3">
+                <span class="font-en font-bold text-olive">03</span>
+                <span class="font-semibold text-ink">채색/명암 →</span>
+              </div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-2 flex items-center justify-center">
+                <img src="./media/image54.jpeg" alt="03 채색 및 명암" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="text-[11px] text-ink-mute font-serif block text-center">연필 명암 및 톤 작업</span>
+            </div>
+
+            <!-- 04 완성 (image29.png) -->
+            <div class="paper-frame p-3 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image29.png', '04 완성')">
+              <div class="flex items-center justify-between pb-2 border-b border-line-border/50 text-xs font-serif mb-3">
+                <span class="font-en font-bold text-rust">04</span>
+                <span class="font-semibold text-ink">완성</span>
+              </div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-2 flex items-center justify-center">
+                <img src="./media/image29.png" alt="04 완성 원고" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="text-[11px] text-ink-mute font-serif block text-center">최종 원고 완성</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-24 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 10: FINAL COMIC (제2장 — 이야기 읽기) ★ 핵심
+         ============================================================== -->
+    <section id="comic" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.09">
+      <div class="max-w-[1240px] mx-auto">
+        <!-- 오프닝 헤더 -->
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <div class="flex items-center gap-4">
+            <span class="font-en text-2xl font-bold text-line-border">02</span>
+            <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">FINAL COMIC</span>
+          </div>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.09–14</span>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal-on-scroll">
+          <div>
+            <span class="font-en text-xs text-rust uppercase tracking-wider font-semibold block mb-1">STORY ARCHIVE</span>
+            <h2 class="font-title text-4xl sm:text-5xl font-bold text-ink mb-3">
+              《미답(未踏)의 인어》
+            </h2>
+            <p class="font-body text-sm sm:text-base text-ink-mute">
+              소년 선이 카메라 하나를 들고 세상 끝으로 향하는 16장의 고화질 연필 원고 전편입니다.
+            </p>
+          </div>
+
+          <!-- 읽기 도구 & 뷰 모드 토글 -->
+          <div class="mt-6 md:mt-0 flex flex-wrap items-center gap-4">
+            <div class="text-xs font-serif text-ink-mute bg-paper-soft px-3 py-1.5 border border-line-border/60 rounded">
+              📖 왼쪽에서 오른쪽으로, 원고 순서대로 읽어주세요
+            </div>
+
+            <!-- 단면 / 펼쳐보기 토글 -->
+            <button id="viewModeToggle" class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-ink text-paper rounded text-xs font-serif hover:bg-olive transition-colors" aria-pressed="false">
+              <span class="material-symbols-outlined text-sm">auto_stories</span>
+              <span id="viewModeText">책 펼쳐보기 (2쪽씩)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 만화 컨테이너 (6개 파트 × 16개 원고) -->
+        <div id="comicContainer" class="flex flex-col gap-20">
+
+          <!-- 파트 A: 원고 01~03 (이야기의 시작) -->
+          <div class="comic-part" id="part-A">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-olive tracking-[0.2em] font-semibold uppercase block mb-1">PART A · 원고 01–03</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">이야기의 시작</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+              <!-- 원고 01 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p01.png', '원고 01 · 선아 오늘 일찍 왔네?')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 01</span>
+                    <span class="font-en">Page 01 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p01.png" alt="미답의 인어 원고 01" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">선아- 오늘 일찍 왔네?</span>
+                </div>
+              </div>
+              <!-- 원고 02 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p02.png', '원고 02 · 투명 물고기')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 02</span>
+                    <span class="font-en">Page 02 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p02.png" alt="미답의 인어 원고 02" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">투명 물고기 사진</span>
+                </div>
+              </div>
+              <!-- 원고 03 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p03.png', '원고 03 · 인어공주 책')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 03</span>
+                    <span class="font-en">Page 03 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p03.png" alt="미답의 인어 원고 03" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">인어공주 책과 친구들의 부정</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 파트 B: 원고 04~06 (길을 떠나 숲으로) -->
+          <div class="comic-part" id="part-B">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-olive tracking-[0.2em] font-semibold uppercase block mb-1">PART B · 원고 04–06</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">길을 떠나 숲으로</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+              <!-- 원고 04 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p04.png', '원고 04 · 인어를 찾으러 길을 나서다')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 04</span>
+                    <span class="font-en">Page 04 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p04.png" alt="미답의 인어 원고 04" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">엄마! 나 인어 만나러 가요</span>
+                </div>
+              </div>
+              <!-- 원고 05 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p05.png', '원고 05 · 집과 길 너머 들과 숲')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 05</span>
+                    <span class="font-en">Page 05 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p05.png" alt="미답의 인어 원고 05" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">집과 길 너머 들과 숲</span>
+                </div>
+              </div>
+              <!-- 원고 06 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p06.png', '원고 06 · 농부 아저씨와의 조우')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 06</span>
+                    <span class="font-en">Page 06 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p06.png" alt="미답의 인어 원고 06" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">아저씨, 농부 아저씨.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 파트 C: 원고 07~08 (농부 아저씨의 조언) -->
+          <div class="comic-part" id="part-C">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-olive tracking-[0.2em] font-semibold uppercase block mb-1">PART C · 원고 07–08</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">바다를 묻다</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center max-w-4xl mx-auto">
+              <!-- 원고 07 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p07.png', '원고 07 · 바다가 있는 곳')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 07</span>
+                    <span class="font-en">Page 07 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p07.png" alt="미답의 인어 원고 07" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">저 산을 넘으면 바다가...</span>
+                </div>
+              </div>
+              <!-- 원고 08 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p08.png', '원고 08 · 그 녀석들은 빛을 무서워 한단다')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 08</span>
+                    <span class="font-en">Page 08 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p08.png" alt="미답의 인어 원고 08" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">빛을 무서워 한단다. 행운을 빈다.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 파트 D: 원고 09~10 (검은 산과 어둠의 소리) -->
+          <div class="comic-part" id="part-D">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-olive tracking-[0.2em] font-semibold uppercase block mb-1">PART D · 원고 09–10</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">검은 산의 어둠</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center max-w-4xl mx-auto">
+              <!-- 원고 09 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p09.png', '원고 09 · 검은 산을 올라가')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 09</span>
+                    <span class="font-en">Page 09 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p09.png" alt="미답의 인어 원고 09" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">검은 산을 올라가. 흰 나무를 잡고.</span>
+                </div>
+              </div>
+              <!-- 원고 10 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p10.png', '원고 10 · 어둠 속에서 들려오는 늑대 소리')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 10</span>
+                    <span class="font-en">Page 10 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p10.png" alt="미답의 인어 원고 10" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">컹 컹 컹 아우우~</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 파트 E: 원고 11~14 (카메라의 빛, 두려움을 넘어) -->
+          <div class="comic-part" id="part-E">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-olive tracking-[0.2em] font-semibold uppercase block mb-1">PART E · 원고 11–14</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">카메라의 빛, 두려움을 넘어</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center max-w-4xl mx-auto">
+              <!-- 원고 11 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p11.png', '원고 11 · 컹 컹 컹!')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 11</span>
+                    <span class="font-en">Page 11 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p11.png" alt="미답의 인어 원고 11" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">어둠 속에서 외치는 소리</span>
+                </div>
+              </div>
+              <!-- 원고 12 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p12.png', '원고 12 · 카메라 플래시 온')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 12</span>
+                    <span class="font-en">Page 12 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p12.png" alt="미답의 인어 원고 12" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">카메라 플래시를 켜다</span>
+                </div>
+              </div>
+              <!-- 원고 13 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p13.png', '원고 13 · 빛을 무서워 한단다!')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 13</span>
+                    <span class="font-en">Page 13 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p13.png" alt="미답의 인어 원고 13" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">플래시 번쩍! "빛을 무서워 한단다"</span>
+                </div>
+              </div>
+              <!-- 원고 14 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p14.png', '원고 14 · 산 정상에 오르다')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-olive transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 14</span>
+                    <span class="font-en">Page 14 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p14.png" alt="미답의 인어 원고 14" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">검은 산 흰 나무를 딛고 정상으로</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 파트 F: 원고 15~16 (마침내 마주한 바다) -->
+          <div class="comic-part" id="part-F">
+            <div class="text-center py-8 border-b border-t border-line-border/40 mb-10">
+              <span class="font-en text-xs text-rust tracking-[0.2em] font-semibold uppercase block mb-1">PART F · 원고 15–16</span>
+              <h3 class="font-title text-2xl sm:text-3xl font-bold text-ink">마침내 마주한 바다</h3>
+            </div>
+            <div class="comic-grid grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center max-w-4xl mx-auto">
+              <!-- 원고 15 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p15.png', '원고 15 · 바다를 발견하다')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-rust transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 15</span>
+                    <span class="font-en">Page 15 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p15.png" alt="미답의 인어 원고 15" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">눈앞에 펼쳐진 바다</span>
+                </div>
+              </div>
+              <!-- 원고 16 -->
+              <div class="comic-page-card w-full max-w-[620px]" onclick="openLightbox('./media/page_comic/p16.png', '원고 16 · 완결 / 풍덩-!')">
+                <div class="paper-frame p-3 sm:p-4 rounded-sm cursor-pointer group hover:border-rust transition-colors">
+                  <div class="flex justify-between items-center text-xs text-ink-mute font-serif pb-2 mb-2 border-b border-line-border/40">
+                    <span class="font-bold text-ink">원고 16 (완결)</span>
+                    <span class="font-en">Page 16 / 16</span>
+                  </div>
+                  <img src="./media/page_comic/p16.png" alt="미답의 인어 원고 16" class="w-full h-auto filter contrast-[105%]" loading="lazy" />
+                  <span class="block mt-2 text-[11px] text-ink-mute font-serif text-center font-medium">풍덩-! 인어를 만나다</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 파트 F 완결 여운 텍스트 -->
+            <div class="max-w-xl mx-auto mt-8 p-5 bg-paper-soft border border-line-border/60 rounded-sm text-center">
+              <span class="font-hand text-xl text-ink font-bold block mb-1">"자신이 그토록 좇아온 것과 마주하게 된다."</span>
+              <p class="text-xs text-ink-mute font-serif">
+                미답(未踏)의 길 끝에서 마침내 증명해낸 꿈의 결말
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="relative w-full mt-24 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 10.5: SPECIAL ARCHIVE · THE STORYBOOK (실물 3D 인터랙티브 책)
+         ============================================================== -->
+    <section id="book-section" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-12 relative scroll-mt-14 overflow-hidden bg-gradient-to-b from-paper via-paper-soft to-paper" data-page="p.15.5">
+      <div class="max-w-[1240px] mx-auto">
+        <!-- 러닝헤드 -->
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <div class="flex items-center gap-3">
+            <span class="inline-block w-2 h-2 rounded-full bg-rust animate-pulse"></span>
+            <span class="font-en text-xs tracking-[0.24em] text-rust uppercase font-semibold">SPECIAL INTERACTIVE · THE STORYBOOK</span>
+          </div>
+          <div class="flex items-center gap-3 text-xs font-serif text-ink-mute">
+            <span class="tracking-widest uppercase">Chapter 06.5</span>
+            <span class="font-bold text-ink">p.15.5</span>
+          </div>
+        </div>
+
+        <!-- 섹션 헤더 -->
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+          <span class="font-hand text-2xl text-rust block mb-2">"종이 책장을 한 장씩 넘기며 만나는 이야기"</span>
+          <h2 class="font-title text-3xl sm:text-5xl font-bold text-ink mb-4">
+            단행본으로 읽는 《미답(未踏)의 인어》
+          </h2>
+          <p class="font-serif text-sm sm:text-base text-ink-mute leading-relaxed">
+            책을 클릭하여 표지를 열고, 좌우 페이지를 터치하여 실제 만화책을 넘겨보듯 감상해보세요.<br class="hidden sm:inline" />
+            종이가 넘어가는 사각거림과 함께 소년 유 선의 여정이 펼쳐집니다.
+          </p>
+        </div>
+
+        <!-- 3D 인터랙티브 책 스테이지 -->
+        <div id="bookStage" class="w-full flex flex-col items-center justify-center relative my-4 sm:my-8 select-none">
+
+          <!-- 3D 뷰포트 컨테이너 -->
+          <div class="book-perspective-wrapper w-full max-w-[960px] flex items-center justify-center min-h-[500px] sm:min-h-[620px] relative">
+
+            <!-- ==============================================
+                 1. 책 닫힘 상태 (CLOSED 3D HARDCOVER)
+                 ============================================== -->
+            <div id="bookClosedCover" class="book-cover-3d group cursor-pointer relative" onclick="openStoryBook()" role="button" aria-label="책 열기">
+              <!-- 하드커버 두께/그림자 층 -->
+              <div class="book-spine-shadow absolute -inset-4 bg-ink/20 rounded-2xl filter blur-xl transform translate-y-6 group-hover:blur-2xl transition-all duration-500"></div>
+
+              <!-- 하드커버 본체 -->
+              <div class="relative w-[300px] sm:w-[380px] h-[430px] sm:h-[530px] rounded-r-xl rounded-l-md overflow-hidden bg-gradient-to-br from-[#2E372E] via-[#222922] to-[#171C17] border-t border-r border-b border-[#4E5C4E]/60 shadow-[18px_20px_35px_rgba(20,25,20,0.5),inset_2px_0_6px_rgba(255,255,255,0.12)] transform transition-transform duration-500 group-hover:-translate-y-3 group-hover:rotate-1">
+                
+                <!-- 가죽/천 패브릭 질감 오버레이 -->
+                <div class="absolute inset-0 opacity-15 mix-blend-overlay pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:12px_12px]"></div>
+
+                <!-- 책등(Spine) 접힘 음영 라인 -->
+                <div class="absolute left-0 top-0 bottom-0 w-8 bg-gradient-to-r from-black/50 via-black/20 to-transparent border-r border-white/5 z-20"></div>
+                <div class="absolute left-6 top-0 bottom-0 w-[1px] bg-white/10 z-20"></div>
+
+                <!-- 책갈피 리본 끈 -->
+                <div class="absolute -top-3 right-12 w-6 h-48 bg-rust rounded-b-sm shadow-md z-30 pointer-events-none transform -rotate-1 origin-top transition-transform group-hover:rotate-3 duration-500">
+                  <div class="absolute bottom-0 left-0 w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-b-[8px] border-b-[#222922]"></div>
+                </div>
+
+                <!-- 표지 프레임 금박 장식 테두리 -->
+                <div class="absolute inset-5 sm:inset-7 border border-[#D4AF37]/50 rounded-lg pointer-events-none flex flex-col items-center justify-between p-6 sm:p-8">
+                  <!-- 상단 코너 장식 -->
+                  <div class="w-full flex justify-between items-center text-[#D4AF37]/70 text-[10px] tracking-[0.3em] font-en uppercase">
+                    <span>✦ FOLIO VOL.1 ✦</span>
+                    <span>2026 EDITION</span>
+                  </div>
+
+                  <!-- 중앙 원형 메인 아트워크 (1.png) -->
+                  <div class="relative my-auto flex flex-col items-center">
+                    <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-full border-2 border-[#D4AF37]/60 p-1.5 shadow-[0_0_20px_rgba(212,175,55,0.25)] bg-[#1F261F] overflow-hidden group-hover:scale-105 transition-transform duration-500">
+                      <img src="./media/page_comic/1.png" alt="미답의 인어 표지 일러스트" class="w-full h-full object-contain filter contrast-[110%] sepia-[15%]" />
+                    </div>
+
+                    <!-- 금박 타이틀 -->
+                    <h3 class="font-title text-2xl sm:text-3xl font-bold text-[#EED888] tracking-wider mt-5 text-center drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                      미답(未踏)의 인어
+                    </h3>
+                    <span class="font-en text-[11px] sm:text-xs text-[#C5A868] tracking-[0.25em] uppercase mt-1">
+                      Untrodden Mermaid
+                    </span>
+                    <span class="font-serif text-[11px] text-[#A08855] tracking-widest mt-1">
+                      글 · 그림 &nbsp;이 주 연
+                    </span>
+                  </div>
+
+                  <!-- 하단 인장/출판 로고 문양 -->
+                  <div class="w-full pt-3 border-t border-[#D4AF37]/30 flex items-center justify-center gap-2 text-[#D4AF37]/80 text-[10px] font-serif">
+                    <span>선(線)이 걷는 이야기책</span>
+                  </div>
+                </div>
+
+                <!-- 종이 측면 입체 두께(Gilded Page Edge) 묘사 -->
+                <div class="absolute right-0 top-2 bottom-2 w-3 bg-gradient-to-l from-[#C8BFAC] via-[#EDE7DA] to-[#B3AA97] shadow-inner rounded-r-sm"></div>
+              </div>
+
+              <!-- 클릭 유도 플로팅 뱃지 -->
+              <div class="mt-8 flex items-center justify-center gap-2 text-ink-mute font-serif text-xs sm:text-sm bg-paper-soft/90 border border-line-border/80 px-5 py-2.5 rounded-full shadow-sm mx-auto w-max group-hover:border-olive group-hover:text-olive transition-all animate-bounce">
+                <span class="material-symbols-outlined text-lg text-rust">auto_stories</span>
+                <span class="font-medium">표지를 클릭하여 이야기책 펼치기</span>
+                <span class="material-symbols-outlined text-sm">touch_app</span>
+              </div>
+            </div>
+
+            <!-- ==============================================
+                 2. 책 펼쳐진 상태 (OPENED SPREAD BOOK)
+                 ============================================== -->
+            <div id="bookSpreadWrapper" class="book-spread-container hidden w-full flex flex-col items-center relative animate-fadeIn">
+              
+              <!-- 상단 책 컨트롤 바 -->
+              <div class="w-full max-w-[880px] flex items-center justify-between mb-4 px-2">
+                <div class="flex items-center gap-3">
+                  <span class="px-2.5 py-1 bg-olive/10 text-olive text-xs font-serif rounded font-medium border border-olive/20 flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-sm">menu_book</span>
+                    <span>단행본 읽기 모드</span>
+                  </span>
+                  <span id="bookPageLabel" class="font-mono text-xs text-ink-mute tracking-wider font-semibold">
+                    SPREAD 01 / 09 (p.01-02)
+                  </span>
+                </div>
+
+                <div class="flex items-center gap-2">
+                  <button type="button" onclick="closeStoryBook()" class="px-3 py-1.5 text-xs font-serif text-ink bg-paper-soft hover:bg-paper border border-line-border/80 rounded transition-colors flex items-center gap-1 shadow-sm" title="책 덮기">
+                    <span class="material-symbols-outlined text-sm">close</span>
+                    <span>책 덮기</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 펼쳐진 3D 양면 책 본체 -->
+              <div id="bookOpenedBook" class="relative w-full max-w-[880px] bg-paper-soft rounded-lg shadow-[0_20px_50px_rgba(40,39,34,0.18),0_4px_12px_rgba(0,0,0,0.08)] border border-line-border/80 p-3 sm:p-5 flex flex-col lg:flex-row items-stretch justify-center gap-3 sm:gap-6 min-h-[460px] sm:min-h-[580px]">
+                
+                <!-- 가운데 접지선(Gutter) 섀도우 -->
+                <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-12 -translate-x-1/2 bg-gradient-to-r from-transparent via-black/15 to-transparent pointer-events-none z-20"></div>
+                <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-[1px] -translate-x-1/2 bg-line-border z-20"></div>
+
+                <!-- ── 좌측 페이지 (Left Page) ── -->
+                <div id="bookLeftPage" class="flex-1 bg-paper/90 rounded border border-line-border/50 p-4 sm:p-6 flex flex-col justify-between relative cursor-pointer group hover:bg-paper transition-colors overflow-hidden" onclick="flipBookPrev()" title="클릭하여 이전 페이지로">
+                  <!-- 이전 장 클릭 힌트 오버레이 -->
+                  <div class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-ink/5 group-hover:bg-ink/15 text-ink-mute flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none">
+                    <span class="material-symbols-outlined text-lg">chevron_left</span>
+                  </div>
+
+                  <!-- 좌측 페이지 콘텐츠 컨테이너 -->
+                  <div id="bookLeftContent" class="w-full h-full flex flex-col items-center justify-center">
+                    <!-- JS로 동적 렌더링 -->
+                  </div>
+
+                  <!-- 좌측 페이지 번호 -->
+                  <div class="w-full flex justify-between items-center text-[11px] font-mono text-ink-mute pt-3 border-t border-line-border/40 mt-3">
+                    <span id="bookLeftPageNum">p.01</span>
+                    <span class="font-serif text-[10px] tracking-widest text-ink-mute/70">미답(未踏)의 인어</span>
+                  </div>
+                </div>
+
+                <!-- ── 우측 페이지 (Right Page) ── -->
+                <div id="bookRightPage" class="flex-1 bg-paper/90 rounded border border-line-border/50 p-4 sm:p-6 flex flex-col justify-between relative cursor-pointer group hover:bg-paper transition-colors overflow-hidden" onclick="flipBookNext()" title="클릭하여 다음 페이지로">
+                  <!-- 다음 장 클릭 힌트 오버레이 -->
+                  <div class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-ink/5 group-hover:bg-ink/15 text-ink-mute flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none">
+                    <span class="material-symbols-outlined text-lg">chevron_right</span>
+                  </div>
+
+                  <!-- 우측 페이지 콘텐츠 컨테이너 -->
+                  <div id="bookRightContent" class="w-full h-full flex flex-col items-center justify-center">
+                    <!-- JS로 동적 렌더링 -->
+                  </div>
+
+                  <!-- 우측 페이지 번호 -->
+                  <div class="w-full flex justify-between items-center text-[11px] font-mono text-ink-mute pt-3 border-t border-line-border/40 mt-3">
+                    <span class="font-serif text-[10px] tracking-widest text-ink-mute/70">이주연 웹툰 포트폴리오</span>
+                    <span id="bookRightPageNum">p.02</span>
+                  </div>
+                </div>
+
+                <!-- 책갈피 꼬리 리본 (오른쪽 상단 걸침) -->
+                <div class="absolute top-0 right-16 w-4 h-12 bg-rust/90 shadow-sm pointer-events-none z-30">
+                  <div class="absolute bottom-0 left-0 w-0 h-0 border-l-[8px] border-l-transparent border-r-[8px] border-r-transparent border-b-[6px] border-b-paper-soft"></div>
+                </div>
+              </div>
+
+              <!-- 하단 컨트롤 버튼 & 썸네일 점 -->
+              <div class="mt-6 flex flex-col sm:flex-row items-center justify-between w-full max-w-[880px] gap-4 px-2">
+                <!-- 이전 / 다음 버튼 -->
+                <div class="flex items-center gap-3">
+                  <button type="button" id="bookPrevBtn" onclick="flipBookPrev()" class="inline-flex items-center gap-1.5 px-4 py-2 bg-paper-soft hover:bg-paper text-ink text-xs font-serif border border-line-border/80 rounded shadow-sm disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+                    <span class="material-symbols-outlined text-sm">west</span>
+                    <span>이전 장</span>
+                  </button>
+
+                  <button type="button" id="bookNextBtn" onclick="flipBookNext()" class="inline-flex items-center gap-1.5 px-5 py-2 bg-ink hover:bg-olive text-paper text-xs font-serif rounded shadow-sm disabled:opacity-40 disabled:cursor-not-allowed transition-colors font-medium">
+                    <span>다음 장 넘기기</span>
+                    <span class="material-symbols-outlined text-sm">east</span>
+                  </button>
+                </div>
+
+                <!-- 썸네일 점 네비게이션 -->
+                <div id="bookDotsNav" class="flex items-center gap-1.5">
+                  <!-- JS로 9개 스프레드 점 생성 -->
+                </div>
+
+                <!-- 단축키 안내 힌트 -->
+                <div class="text-[11px] text-ink-mute font-serif hidden sm:flex items-center gap-1.5">
+                  <span class="kbd px-1.5 py-0.5 bg-paper border border-line-border text-[10px] rounded font-mono">←</span>
+                  <span class="kbd px-1.5 py-0.5 bg-paper border border-line-border text-[10px] rounded font-mono">→</span>
+                  <span>키보드 방향키로도 넘길 수 있습니다</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <div class="relative w-full mt-20 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 11: OTHER WORKS (색이 터지는 반전 부록) / p.16
+         ============================================================== -->
+    <section id="other-works" class="py-28 px-6 lg:px-12 bg-ink text-paper relative scroll-mt-10" data-page="p.16">
+      <div class="max-w-[1240px] mx-auto">
+        <!-- 러닝헤드 -->
+        <div class="flex items-center justify-between pb-4 border-b border-neutral-700 mb-12 reveal-on-scroll">
+          <div class="flex items-center gap-4">
+            <span class="font-en text-xs tracking-[0.24em] text-neutral-400 uppercase font-semibold">OTHER WORKS · SPECIAL ARCHIVE</span>
+          </div>
+          <span class="font-serif text-xs text-neutral-400 font-medium">p.16</span>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-16 reveal-on-scroll">
+          <div>
+            <span class="font-en text-xs text-rust uppercase tracking-widest font-semibold block mb-2">FULL COLOR WEBTOON</span>
+            <h2 class="font-title text-4xl sm:text-5xl font-bold text-paper mb-4">
+              그 외 작업물: 《신기 하신가요?》
+            </h2>
+            <p class="text-neutral-400 font-body text-base max-w-xl leading-relaxed">
+              흑백 연필의 서정적 세계를 지나 처음으로 펼쳐지는 강렬한 컬러 웹툰 작업물입니다.<br />
+              전통 판타지와 감각적인 색채 연출을 확인하실 수 있습니다.
+            </p>
+          </div>
+          <div class="mt-4 lg:mt-0 text-xs text-neutral-400 font-serif">
+            🔍 이미지를 클릭하면 원본 고해상도로 확대됩니다.
+          </div>
+        </div>
+
+        <!-- 컬러 웹툰 갤러리 3열 그리드 (image57 타이틀, image55 일러스트, image56 원고 발췌) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal-on-scroll">
+          <!-- 좌측 컬럼: 타이틀 로고 & 일러스트 (image57, image55) -->
+          <div class="lg:col-span-5 flex flex-col gap-8">
+            <!-- 타이틀 로고 (image57.png) -->
+            <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image57.png', '웹툰 타이틀 & 일러스트 로고')">
+              <span class="text-xs text-neutral-400 font-serif block mb-3">웹툰 (타이틀 &amp; 일러스트)</span>
+              <div class="overflow-hidden bg-neutral-950 p-2 flex items-center justify-center">
+                <img src="./media/image57.png" alt="신기 하신가요? 타이틀 로고" class="w-full h-auto object-contain hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </div>
+            </div>
+
+            <!-- 메인 일러스트 (image55.png) -->
+            <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image55.png', '『신기 하신가요?』 메인 일러스트')">
+              <span class="text-xs text-neutral-400 font-serif block mb-3">캐릭터 일러스트</span>
+              <div class="overflow-hidden bg-neutral-950 flex items-center justify-center">
+                <img src="./media/image55.png" alt="신기 하신가요? 일러스트" class="w-full h-auto object-contain hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측 컬럼: 웹툰 본문 원고 발췌 (image56.png) -->
+          <div class="lg:col-span-7">
+            <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-sm cursor-pointer group" onclick="openLightbox('./media/image56.png', '『신기 하신가요?』 웹툰 작업물 중 일부')">
+              <div class="flex items-center justify-between text-xs text-neutral-400 font-serif pb-3 mb-3 border-b border-neutral-800">
+                <span class="font-bold text-paper">웹툰 작업물 발췌</span>
+                <span class="font-en text-neutral-500">EXCERPT</span>
+              </div>
+              <div class="overflow-hidden bg-neutral-950 flex items-center justify-center">
+                <img src="./media/image56.png" alt="『신기 하신가요?』 웹툰 작업물 중 일부" class="w-full h-auto object-contain hover:scale-102 transition-transform duration-500" loading="lazy" />
+              </div>
+              <div class="mt-4 flex items-center justify-between text-xs text-neutral-400 font-serif">
+                <span>『신기 하신가요?』 웹툰 작업물 중 일부</span>
+                <span class="font-en text-[11px] text-neutral-500">COLOR COMIC PAGE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 반전 섹션 마무리 -->
+        <div class="mt-20 pt-8 border-t border-neutral-800 text-center">
+          <p class="font-serif text-sm text-neutral-400">
+            기획·콘티·선화뿐 아니라 감각적인 디지털 채색과 컷 연출까지 폭넓은 스펙트럼을 소화합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 12: STRENGTH (강점) / p.17
+         ============================================================== -->
+    <section id="strength" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.07">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">CREATIVE STRENGTH</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.17</span>
+        </div>
+
+        <div class="max-w-2xl mb-16 reveal-on-scroll">
+          <h2 class="font-title text-3xl sm:text-4xl text-ink font-bold mb-3">
+            이야기를 끝까지 이어가는 힘
+          </h2>
+          <p class="font-body text-ink-mute text-base leading-relaxed">
+            한 편의 이야기를 완결까지 이끌어내는 창작자의 네 가지 핵심 역량입니다.
+          </p>
+        </div>
+
+        <!-- 4개 역량 카드 (이미지 삽화 포함) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+          <!-- 01 스토리텔링 (image58.png) -->
+          <div class="paper-frame p-5 rounded-sm flex flex-col justify-between group cursor-pointer hover:border-olive transition-colors" onclick="openLightbox('./media/image58.png', '01 스토리텔링')">
+            <div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-4">
+                <img src="./media/image58.png" alt="01 스토리텔링" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="font-en text-xs text-rust font-bold block mb-1">01</span>
+              <h3 class="font-title text-xl font-bold text-ink mb-1.5">스토리텔링</h3>
+            </div>
+            <p class="text-xs text-ink-mute font-body pt-3 border-t border-line-border/40">
+              메시지가 명확한 성장 서사 구성
+            </p>
+          </div>
+
+          <!-- 02 캐릭터 디자인 (image59.png) -->
+          <div class="paper-frame p-5 rounded-sm flex flex-col justify-between group cursor-pointer hover:border-olive transition-colors" onclick="openLightbox('./media/image59.png', '02 캐릭터 디자인')">
+            <div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-4">
+                <img src="./media/image59.png" alt="02 캐릭터 디자인" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="font-en text-xs text-olive font-bold block mb-1">02</span>
+              <h3 class="font-title text-xl font-bold text-ink mb-1.5">캐릭터 디자인</h3>
+            </div>
+            <p class="text-xs text-ink-mute font-body pt-3 border-t border-line-border/40">
+              친근하고 귀여운 캐릭터 디자인
+            </p>
+          </div>
+
+          <!-- 03 감성 연출 (image60.png) -->
+          <div class="paper-frame p-5 rounded-sm flex flex-col justify-between group cursor-pointer hover:border-olive transition-colors" onclick="openLightbox('./media/image60.png', '03 감성 연출')">
+            <div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-4">
+                <img src="./media/image60.png" alt="03 감성 연출" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="font-en text-xs text-olive font-bold block mb-1">03</span>
+              <h3 class="font-title text-xl font-bold text-ink mb-1.5">감성 연출</h3>
+            </div>
+            <p class="text-xs text-ink-mute font-body pt-3 border-t border-line-border/40">
+              동화적 분위기와 묵직한 여운 표현
+            </p>
+          </div>
+
+          <!-- 04 꾸준함 (image61.png) -->
+          <div class="paper-frame p-5 rounded-sm flex flex-col justify-between group cursor-pointer hover:border-rust transition-colors" onclick="openLightbox('./media/image61.png', '04 꾸준함')">
+            <div>
+              <div class="overflow-hidden aspect-[3/4] bg-[#ECE8DF] mb-4">
+                <img src="./media/image61.png" alt="04 꾸준함" class="w-full h-full object-cover filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="font-en text-xs text-rust font-bold block mb-1">04</span>
+              <h3 class="font-title text-xl font-bold text-ink mb-1.5">꾸준함</h3>
+            </div>
+            <p class="text-xs text-ink-mute font-body pt-3 border-t border-line-border/40">
+              지속적인 창작과 성실한 마감 경험
+            </p>
+          </div>
+        </div>
+
+        <div class="relative w-full mt-24 flex items-center justify-center">
+          <div class="w-full border-t border-line-border/60"></div>
+          <div class="absolute px-4 bg-paper text-ink-mute">
+            <span class="inline-block w-2.5 h-2.5 rounded-full border border-line-border bg-paper-soft"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================================
+         섹션 13: CONTACT (엔딩) / p.18
+         ============================================================== -->
+    <section id="contact" class="py-24 px-6 lg:px-12 relative scroll-mt-14" data-page="p.18">
+      <div class="max-w-[1240px] mx-auto">
+        <div class="flex items-center justify-between pb-4 border-b border-line-border/60 mb-12 reveal-on-scroll">
+          <span class="font-en text-xs tracking-[0.22em] text-olive uppercase font-semibold">CONTACT &amp; ENDING</span>
+          <span class="font-serif text-xs text-ink-mute font-medium">p.18</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- 좌측: 유 선 스케치 아트워크 (image62.png) -->
+          <div class="lg:col-span-5 reveal-on-scroll">
+            <div class="paper-frame p-6 rounded-sm text-center relative">
+              <div class="overflow-hidden aspect-square max-w-[320px] mx-auto mb-4 bg-[#ECE8DF] rounded-sm cursor-pointer" onclick="openLightbox('./media/image62.png', 'THANK YOU / 유 선')">
+                <img src="./media/image62.png" alt="감사합니다 유 선 스케치" class="w-full h-full object-contain filter contrast-[105%]" loading="lazy" />
+              </div>
+              <span class="font-hand text-xl text-rust font-bold">"꿈을 향해, 한 장면씩."</span>
+              <span class="block text-xs text-ink-mute font-serif mt-1">이주연 작가의 다음 여정을 기대해 주세요.</span>
+            </div>
+          </div>
+
+          <!-- 우측: 연락처 및 맺음말 -->
+          <div class="lg:col-span-7 flex flex-col items-start reveal-on-scroll">
+            <span class="font-en text-5xl sm:text-6xl font-bold tracking-tight text-ink mb-2">THANK YOU</span>
+            <h2 class="font-title text-2xl sm:text-3xl font-bold text-ink mb-4">
+              다음 이야기를 함께 만들겠습니다.
+            </h2>
+            <p class="font-body text-ink-mute text-base leading-relaxed mb-8">
+              웹툰 연재, 스토리 기획, 일러스트 협업 및 프로젝트 문의는 언제든 편하게 연락 주시기 바랍니다.
+            </p>
+
+            <!-- 연락처 리스트 -->
+            <div class="w-full max-w-lg space-y-4 mb-8">
+              <!-- 이메일 및 복사 버튼 -->
+              <div class="paper-frame p-4 rounded-sm flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-olive">mail</span>
+                  <div>
+                    <span class="font-en text-[11px] text-ink-mute block">EMAIL</span>
+                    <a href="mailto:lialee0108@naver.com" class="font-mono text-sm sm:text-base font-medium text-ink hover:text-rust transition-colors">
+                      lialee0108@naver.com
+                    </a>
+                  </div>
+                </div>
+                <button id="copyEmailBtn" class="px-3 py-1.5 bg-paper border border-line-border hover:border-olive rounded text-xs font-serif text-ink transition-colors" onclick="copyEmail()">
+                  이메일 복사
+                </button>
+              </div>
+
+              <!-- 인스타그램 -->
+              <div class="paper-frame p-4 rounded-sm flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-olive">photo_camera</span>
+                  <div>
+                    <span class="font-en text-[11px] text-ink-mute block">INSTAGRAM</span>
+                    <span class="font-mono text-sm sm:text-base font-medium text-ink">@ju.y2on_06</span>
+                  </div>
+                </div>
+                <a href="https://instagram.com/ju.y2on_06" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-paper border border-line-border hover:border-olive rounded text-xs font-serif text-ink transition-colors">
+                  방문하기 ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- 맨 위로 가기 버튼 -->
+            <a href="#hero" class="inline-flex items-center gap-2 text-xs font-serif text-ink-mute hover:text-rust transition-colors">
+              <span class="material-symbols-outlined text-sm">arrow_upward</span>
+              <span>맨 위로 이동</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 잔잔한 물결 SVG (바다 도착 시그니처) -->
+        <div class="mt-20 pt-10 text-center">
+          <svg class="w-36 h-6 mx-auto stroke-ink-mute/60 fill-none" viewBox="0 0 144 24">
+            <path d="M 0 12 Q 18 4 36 12 T 72 12 T 108 12 T 144 12" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span class="font-serif text-xs text-ink-mute block mt-2">마침내 만난 바다 · 2026</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================================================
+       푸터 (Footer)
+       ============================================================== -->
+  <footer class="w-full py-8 border-t border-line-border/60 bg-paper-soft text-center text-xs text-ink-mute font-serif">
+    <div class="max-w-[1240px] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span class="font-en uppercase tracking-wider text-[11px]">© 2026 Lee Ju-yeon. All Rights Reserved.</span>
+      <span class="text-xs">선(線)이 걷는 이야기책 — 원페이지 웹 포트폴리오</span>
+      <span class="font-en text-[11px] text-olive">PRODUCED FROM PORTFOLIO PPT</span>
+    </div>
+  </footer>
+
+  <!-- ==============================================================
+       전역 이미지 라이트박스 모달 (Global Lightbox)
+       ============================================================== -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm transition-opacity duration-300" role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
+    <!-- 닫기 버튼 -->
+    <button id="lightboxCloseBtn" class="absolute top-6 right-6 text-paper hover:text-rust text-3xl z-50 p-2 focus:outline-none" aria-label="닫기">
+      <span class="material-symbols-outlined text-3xl">close</span>
+    </button>
+
+    <!-- 모달 컨텐츠 -->
+    <div class="relative max-w-5xl max-h-[90vh] flex flex-col items-center justify-center">
+      <img id="lightboxImg" src="" alt="확대된 이미지" class="max-w-full max-h-[80vh] object-contain shadow-2xl rounded-sm border border-neutral-700" />
+      <p id="lightboxCaption" class="mt-4 text-paper text-sm sm:text-base font-serif text-center max-w-2xl px-4"></p>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 (이메일 복사 등) -->
+  <div id="toastNotification" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 bg-ink text-paper text-xs font-serif px-5 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+    이메일 주소가 클립보드에 복사되었습니다!
+  </div>
+
+  <!-- ==============================================================
+       스크립트 (인터랙션, 연필선 그리기, 스크롤 감지, 라이트박스)
+       ============================================================== -->
+  <script>
+    // 1. 스크롤 등장 효과 (IntersectionObserver)
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-on-scroll').forEach(el => revealObserver.observe(el));
+
+    // 2. 현재 쪽번호(Folio) & 상단 프로그레스 바 & 내비 하이라이트
+    const sections = document.querySelectorAll('section[data-page]');
+    const folioIndicator = document.getElementById('folioPageIndicator');
+    const mobileProgressBar = document.getElementById('mobileProgressBar');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      const scrollPos = window.scrollY + 200;
+      const totalDocHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (window.scrollY / totalDocHeight) * 100;
+      
+      if (mobileProgressBar) {
+        mobileProgressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+      }
+
+      // 섹션 감지
+      let currentSectionId = '';
+      let currentPage = 'p.01';
+
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        if (scrollPos >= top && scrollPos < top + height) {
+          currentPage = section.getAttribute('data-page');
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+
+      if (folioIndicator) folioIndicator.textContent = currentPage;
+
+      // 내비게이션 링크 하이라이트
+      navLinks.forEach(link => {
+        const href = link.getAttribute('href').replace('#', '');
+        if (href === currentSectionId) {
+          link.classList.add('text-rust', 'font-bold');
+          link.classList.remove('text-ink-mute');
+        } else {
+          link.classList.remove('text-rust', 'font-bold');
+          link.classList.add('text-ink-mute');
+        }
+      });
+
+      // 연필선 경로 그리기 업데이트
+      updatePencilLine();
+    }, { passive: true });
+
+    // 3. 시그니처 연필선 (SVG Path) 동적 렌더링
+    function updatePencilLine() {
+      const path = document.getElementById('pencilPath');
+      if (!path) return;
+
+      const docHeight = document.documentElement.scrollHeight;
+      const scrollY = window.scrollY;
+      const winHeight = window.innerHeight;
+      const currentScrollBottom = scrollY + winHeight;
+
+      // 화면 높이에 맞춰 좌측 여백을 따라 흐르는 연필선 경로 생성
+      const xOffset = 36;
+      let d = `M ${xOffset} 350 `;
+      
+      const step = 400;
+      for (let y = 350; y < currentScrollBottom + 200 && y < docHeight - 300; y += step) {
+        const wobble = Math.sin(y * 0.005) * 6;
+        d += `L ${xOffset + wobble} ${y} `;
+      }
+
+      path.setAttribute('d', d);
+    }
+    updatePencilLine();
+
+    // 4. 모바일 메뉴 열기/닫기
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        if (isOpen) {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // 5. 전역 라이트박스 (Lightbox)
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+
+    function openLightbox(src, caption) {
+      if (!lightboxModal) return;
+      lightboxImg.src = src;
+      lightboxCaption.textContent = caption || '';
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      if (!lightboxModal) return;
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightbox);
+    if (lightboxModal) {
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightboxModal && !lightboxModal.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+
+    // 6. 스토리보드 Before/After 토글
+    const toggleFlipBtn = document.getElementById('toggleFlipBtn');
+    const roughBoardCard = document.getElementById('roughBoardCard');
+    const finalBoardCard = document.getElementById('finalBoardCard');
+    const flipBtnText = document.getElementById('flipBtnText');
+    let isFlipped = false;
+
+    if (toggleFlipBtn && roughBoardCard && finalBoardCard) {
+      toggleFlipBtn.addEventListener('click', () => {
+        isFlipped = !isFlipped;
+        if (isFlipped) {
+          roughBoardCard.classList.add('scale-105', 'border-olive');
+          finalBoardCard.classList.remove('scale-105', 'border-olive');
+          flipBtnText.textContent = '완성 원고와 비교하기';
+        } else {
+          roughBoardCard.classList.remove('scale-105', 'border-olive');
+          finalBoardCard.classList.remove('scale-105', 'border-olive');
+          flipBtnText.textContent = '러프 콘티만 크게 보기';
+        }
+      });
+    }
+
+    // 7. 만화 읽기 모드 (1쪽씩 / 2쪽씩 펼쳐보기 토글)
+    const viewModeToggle = document.getElementById('viewModeToggle');
+    const viewModeText = document.getElementById('viewModeText');
+    const comicGrids = document.querySelectorAll('.comic-grid');
+    let isSpreadView = false;
+
+    if (viewModeToggle) {
+      viewModeToggle.addEventListener('click', () => {
+        isSpreadView = !isSpreadView;
+        viewModeToggle.setAttribute('aria-pressed', isSpreadView ? 'true' : 'false');
+
+        comicGrids.forEach(grid => {
+          if (isSpreadView) {
+            grid.classList.remove('md:grid-cols-3');
+            grid.classList.add('md:grid-cols-2');
+          } else {
+            grid.classList.add('md:grid-cols-3');
+            grid.classList.remove('md:grid-cols-2');
+          }
+        });
+
+        viewModeText.textContent = isSpreadView ? '원래대로 보기 (3열)' : '책 펼쳐보기 (2쪽씩)';
+      });
+    }
+
+    // 8. 이메일 클립보드 복사
+    function copyEmail() {
+      const email = 'lialee0108@naver.com';
+      navigator.clipboard.writeText(email).then(() => {
+        const toast = document.getElementById('toastNotification');
+        const btn = document.getElementById('copyEmailBtn');
+        if (btn) btn.textContent = '복사됨!';
+        if (toast) {
+          toast.style.opacity = '1';
+          setTimeout(() => {
+            toast.style.opacity = '0';
+            if (btn) btn.textContent = '이메일 복사';
+          }, 2000);
+        }
+      }).catch(err => {
+        alert('이메일 주소: ' + email);
+      });
+    }
+  </script>
+
+  <!-- ==============================================================
+       인터랙티브 엔진: 극사실적 구름 + 연필 스케치 트레일 + 3D 플립북 + 만화 효과음 + 3D 틸트
+       ============================================================== -->
+
+  <!-- 1. 극사실적 움직이는 구름 배경 캔버스 -->
+  <canvas id="cloudCanvas" style="
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.88;
+  " aria-hidden="true"></canvas>
+
+  <!-- 2. 실시간 연필 스케치 트레일 캔버스 (마우스로 화면에 연필 선 드로잉) -->
+  <canvas id="pencilTrailCanvas" style="
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9996;
+  " aria-hidden="true"></canvas>
+
+  <!-- 3. 잉크 튐 컨테이너 -->
+  <div id="inkSplashContainer" style="
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9998;
+    overflow: hidden;
+  " aria-hidden="true"></div>
+
+  <!-- 4. 연필 커서 SVG -->
+  <div id="pencilCursor" style="
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-3px, -76px) rotate(32deg);
+    display: none;
+    filter: drop-shadow(2px 6px 8px rgba(40,39,34,0.35));
+    transition: transform 0.08s ease-out;
+  " aria-hidden="true">
+    <svg viewBox="0 0 24 82" width="22" height="76" xmlns="http://www.w3.org/2000/svg">
+      <!-- 핑크 지우개 부분 -->
+      <rect x="6" y="0" width="12" height="11" rx="3" fill="#E5B2A6"/>
+      <rect x="6" y="9" width="12" height="3" rx="0" fill="#C49084"/>
+      <!-- 연필 금속 테 (알루미늄/골드 페룰) -->
+      <rect x="5.5" y="12" width="13" height="6" rx="1" fill="#A89A6C" stroke="#7A6E48" stroke-width="0.5"/>
+      <rect x="6" y="14" width="12" height="1.5" rx="0" fill="#E2D4A8" opacity="0.8"/>
+      <!-- 연필 육각 몸통 (따뜻한 노란 황토색) -->
+      <rect x="6" y="18" width="12" height="46" fill="#E8B84B"/>
+      <!-- 몸통 능선 하이라이트 & 섀도우 -->
+      <rect x="6" y="18" width="3.5" height="46" fill="#F8D478" opacity="0.9"/>
+      <rect x="14.5" y="18" width="3.5" height="46" fill="#C4942A" opacity="0.75"/>
+      <line x1="9.5" y1="18" x2="9.5" y2="64" stroke="#B88420" stroke-width="0.6" opacity="0.6"/>
+      <line x1="14.5" y1="18" x2="14.5" y2="64" stroke="#B88420" stroke-width="0.6" opacity="0.6"/>
+      <!-- 깎인 나무 원뿔 (우드 텍스처) -->
+      <path d="M6,64 L12,80 L18,64 Z" fill="#D9B477"/>
+      <path d="M6,64 L9.5,64 L12,80 Z" fill="#ECCB90" opacity="0.9"/>
+      <path d="M14.5,64 L18,64 L12,80 Z" fill="#BF985A" opacity="0.75"/>
+      <!-- 흑연 흑심 (날카롭게 깎인 팁) -->
+      <path d="M10,74.5 L12,81.5 L14,74.5 Z" fill="#1E1C1A"/>
+      <circle cx="12" cy="81" r="1.2" fill="#3A3835"/>
+    </svg>
+  </div>
+
+  <style>
+    /* 연필 커서 활성화 시 기본 커서 숨김 */
+    body.pencil-active,
+    body.pencil-active * {
+      cursor: none !important;
+    }
+
+    /* 잉크 튐 방울 */
+    .ink-drop {
+      position: absolute;
+      border-radius: 50%;
+      background: #282722;
+      transform-origin: center;
+      animation: inkDropAnim 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+      pointer-events: none;
+    }
+    .ink-drop.colored { background: #74765A; }
+    .ink-drop.rust    { background: #9A5F4B; }
+    @keyframes inkDropAnim {
+      0%   { transform: scale(0) translate(0, 0); opacity: 1; }
+      40%  { opacity: 0.95; }
+      100% { transform: scale(1) translate(var(--tx, 0), var(--ty, 0)); opacity: 0; }
+    }
+
+    /* 잉크 메인 번짐 */
+    .ink-splash {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(40,39,34,0.95) 0%, rgba(40,39,34,0.3) 65%, transparent 100%);
+      transform: scale(0);
+      animation: inkSplashAnim 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      pointer-events: none;
+    }
+    @keyframes inkSplashAnim {
+      0%   { transform: scale(0); opacity: 1; }
+      60%  { opacity: 0.7; }
+      100% { transform: scale(1.15); opacity: 0; }
+    }
+
+    /* 3D 카드 패럴랙스 틸트 & 그림자 텐션 */
+    .paper-frame {
+      transition: transform 0.25s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.2, 0, 0.2, 1);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .paper-frame:hover {
+      box-shadow: 0 16px 36px rgba(40, 39, 34, 0.12), 0 4px 12px rgba(40, 39, 34, 0.06);
+    }
+    .paper-frame img {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
+    }
+    .paper-frame:hover img {
+      transform: scale(1.025);
+    }
+
+    /* 3D 플립 카드 (Flip Card) */
+    .flip-card-wrapper {
+      perspective: 1400px;
+    }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.65s cubic-bezier(0.34, 1.3, 0.64, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card-wrapper.is-flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card-front, .flip-card-back {
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 4px;
+    }
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      transform: rotateY(180deg);
+      background-color: var(--paper-soft);
+      border: 1px dashed #C8BFA8;
+      box-shadow: 0 4px 20px rgba(40,39,34,0.06);
+    }
+
+    /* 3D 책 페이지 넘김 효과 */
+    .book-perspective-wrapper {
+      perspective: 2000px;
+    }
+    .page-turn-anim-right {
+      animation: pageTurnRight 0.55s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    .page-turn-anim-left {
+      animation: pageTurnLeft 0.55s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    @keyframes pageTurnRight {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      50% { transform: rotateY(-40deg) scale(0.96); opacity: 0.7; }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; }
+    }
+    @keyframes pageTurnLeft {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      50% { transform: rotateY(40deg) scale(0.96); opacity: 0.7; }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; }
+    }
+  </style>
+
+  <script>
+    // ============================================================
+    // A. 3D 인터랙티브 책 (Interactive Flipbook Controller)
+    // ============================================================
+    const storyBookData = [
+      {
+        spread: 1,
+        label: "SPREAD 01 / 09 · 서문 & 원고 01",
+        left: {
+          type: "prologue",
+          title: "작가의 말 & 작품 개요",
+          body: `
+            <div class="h-full flex flex-col justify-between py-2 text-ink">
+              <div>
+                <span class="font-en text-xs tracking-widest text-rust uppercase font-semibold block mb-2">PROLOGUE</span>
+                <h4 class="font-title text-2xl font-bold mb-4">선(線)이 걷는 이야기책</h4>
+                <p class="font-serif text-xs sm:text-sm text-ink-mute leading-relaxed mb-4">
+                  "모두가 불가능하다고 말했을 때, 소년 선은 자신의 발걸음을 믿고 언덕을 올랐습니다."
+                </p>
+                <div class="p-3 bg-paper-soft border border-line-border/60 rounded text-xs font-serif text-ink space-y-1.5">
+                  <div class="flex justify-between">
+                    <span class="text-ink-mute">제목</span>
+                    <span class="font-bold">《미답(未踏)의 인어》</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-ink-mute">형식</span>
+                    <span>출판만화형 흑백 연필 원고</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-ink-mute">분량</span>
+                    <span>16 페이지 완결</span>
+                  </div>
+                </div>
+              </div>
+              <div class="border-t border-line-border/60 pt-3 flex items-center justify-between">
+                <span class="font-hand text-lg text-rust">글·그림 이주연</span>
+                <span class="font-en text-[11px] text-ink-mute">Folio Book Edition</span>
+              </div>
+            </div>
+          `,
+          pageNum: "PROLOGUE"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p01.png",
+          caption: "원고 01: 언덕 위의 소년 유 선",
+          pageNum: "p.01"
+        }
+      },
+      {
+        spread: 2,
+        label: "SPREAD 02 / 09 · 원고 02 - 03",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p02.png",
+          caption: "원고 02: 인어의 소문과 믿음",
+          pageNum: "p.02"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p03.png",
+          caption: "원고 03: 친구들의 부정과 다짐",
+          pageNum: "p.03"
+        }
+      },
+      {
+        spread: 3,
+        label: "SPREAD 03 / 09 · 원고 04 - 05",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p04.png",
+          caption: "원고 04: 여정의 시작 (엄마, 나 다녀올게요)",
+          pageNum: "p.04"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p05.png",
+          caption: "원고 05: 산길에서의 조우",
+          pageNum: "p.05"
+        }
+      },
+      {
+        spread: 4,
+        label: "SPREAD 04 / 09 · 원고 06 - 07",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p06.png",
+          caption: "원고 06: 농부 아저씨의 경고",
+          pageNum: "p.06"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p07.png",
+          caption: "원고 07: 홍시아와의 동행",
+          pageNum: "p.07"
+        }
+      },
+      {
+        spread: 5,
+        label: "SPREAD 05 / 09 · 원고 08 - 09",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p08.png",
+          caption: "원고 08: 짙어지는 안개와 두려움",
+          pageNum: "p.08"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p09.png",
+          caption: "원고 09: 서로를 지탱하는 발걸음",
+          pageNum: "p.09"
+        }
+      },
+      {
+        spread: 6,
+        label: "SPREAD 06 / 09 · 원고 10 - 11",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p10.png",
+          caption: "원고 10: 험준한 바위산의 고비",
+          pageNum: "p.10"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p11.png",
+          caption: "원고 11: 정상을 향한 결의",
+          pageNum: "p.11"
+        }
+      },
+      {
+        spread: 7,
+        label: "SPREAD 07 / 09 · 원고 12 - 13",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p12.png",
+          caption: "원고 12: 구름 너머 펼쳐진 바다",
+          pageNum: "p.12"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p13.png",
+          caption: "원고 13: 파도 소리와 절벽 끝",
+          pageNum: "p.13"
+        }
+      },
+      {
+        spread: 8,
+        label: "SPREAD 08 / 09 · 원고 14 - 15",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p14.png",
+          caption: "원고 14: 바다를 향한 도약",
+          pageNum: "p.14"
+        },
+        right: {
+          type: "image",
+          src: "./media/page_comic/p15.png",
+          caption: "원고 15: 푸른 물속으로의 입수",
+          pageNum: "p.15"
+        }
+      },
+      {
+        spread: 9,
+        label: "SPREAD 09 / 09 · 원고 16 & 완결 에필로그",
+        left: {
+          type: "image",
+          src: "./media/page_comic/p16.png",
+          caption: "원고 16: 풍덩-! 마침내 마주한 인어",
+          pageNum: "p.16"
+        },
+        right: {
+          type: "epilogue",
+          title: "에필로그 & 완결 감상",
+          body: `
+            <div class="h-full flex flex-col justify-between py-2 text-ink text-center">
+              <div>
+                <span class="font-en text-xs tracking-widest text-olive uppercase font-semibold block mb-2">EPILOGUE</span>
+                <h4 class="font-title text-2xl font-bold mb-4">여정의 끝에서 만난 바다</h4>
+                <div class="w-16 h-[1px] bg-line-border mx-auto mb-4"></div>
+                <p class="font-serif text-xs sm:text-sm text-ink-mute leading-relaxed mb-6">
+                  "아이들이 나아간 길은 단순한 바다가 아니라,<br/>
+                  스스로의 발로 디뎌낸 미답(未踏)의 세계였습니다."
+                </p>
+                <div class="p-3 bg-paper-soft border border-line-border/60 rounded text-xs font-serif text-ink-mute">
+                  끝까지 《미답(未踏)의 인어》 책장을 넘겨주셔서 진심으로 감사드립니다.<br/>
+                  이주연의 더 다채로운 작업물은 아래 섹션에서 계속 이어집니다.
+                </div>
+              </div>
+              <div class="border-t border-line-border/60 pt-3 flex flex-col items-center gap-2">
+                <span class="font-hand text-2xl text-rust">2026 이주연 드림</span>
+                <button type="button" onclick="closeStoryBook()" class="text-xs text-olive underline hover:text-ink">
+                  책 덮고 포트폴리오 계속 보기
+                </button>
+              </div>
+            </div>
+          `,
+          pageNum: "FIN"
+        }
+      }
+    ];
+
+    let currentStorySpread = 0;
+
+    // 책장 넘기는 소리 (Web Audio API로 종이 마찰음 실감 생성)
+    function playPageTurnSound() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const duration = 0.28;
+        const buffer = ctx.createBuffer(1, Math.floor(ctx.sampleRate * duration), ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        
+        // 종이 질감의 핑크/브라운 노이즈 마찰음
+        let b0 = 0, b1 = 0, b2 = 0;
+        for (let i = 0; i < data.length; i++) {
+          const white = Math.random() * 2 - 1;
+          b0 = 0.99886 * b0 + white * 0.0555179;
+          b1 = 0.99332 * b1 + white * 0.0750759;
+          b2 = 0.96900 * b2 + white * 0.1538520;
+          const pink = b0 + b1 + b2 + white * 0.5362;
+          const env = Math.sin((i / data.length) * Math.PI);
+          data[i] = pink * 0.18 * env;
+        }
+
+        const source = ctx.createBufferSource();
+        source.buffer = buffer;
+        const filter = ctx.createBiquadFilter();
+        filter.type = "bandpass";
+        filter.frequency.setValueAtTime(1400, ctx.currentTime);
+        filter.Q.setValueAtTime(1.8, ctx.currentTime);
+
+        const gain = ctx.createGain();
+        gain.gain.setValueAtTime(0.4, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + duration);
+
+        source.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+        source.start();
+      } catch(e) {}
+    }
+
+    function renderStorySpread(index) {
+      const data = storyBookData[index];
+      if (!data) return;
+
+      const leftEl  = document.getElementById('bookLeftContent');
+      const rightEl = document.getElementById('bookRightContent');
+      const labelEl = document.getElementById('bookPageLabel');
+      const leftNumEl  = document.getElementById('bookLeftPageNum');
+      const rightNumEl = document.getElementById('bookRightPageNum');
+      const prevBtn = document.getElementById('bookPrevBtn');
+      const nextBtn = document.getElementById('bookNextBtn');
+
+      if (labelEl) labelEl.textContent = data.label;
+      if (leftNumEl) leftNumEl.textContent = data.left.pageNum;
+      if (rightNumEl) rightNumEl.textContent = data.right.pageNum;
+
+      // 좌측 페이지 렌더링
+      if (leftEl) {
+        if (data.left.type === 'image') {
+          leftEl.innerHTML = `
+            <div class="w-full h-full flex flex-col items-center justify-center relative group/img">
+              <img src="${data.left.src}" alt="${data.left.caption}" class="max-h-[360px] sm:max-h-[460px] w-auto object-contain rounded shadow-sm filter contrast-[105%]" />
+              <div class="absolute bottom-2 right-2 bg-paper/90 px-2 py-0.5 text-[10px] font-serif text-ink-mute rounded border border-line-border/60">
+                ${data.left.caption}
+              </div>
+            </div>
+          `;
+        } else {
+          leftEl.innerHTML = data.left.body;
+        }
+      }
+
+      // 우측 페이지 렌더링
+      if (rightEl) {
+        if (data.right.type === 'image') {
+          rightEl.innerHTML = `
+            <div class="w-full h-full flex flex-col items-center justify-center relative group/img">
+              <img src="${data.right.src}" alt="${data.right.caption}" class="max-h-[360px] sm:max-h-[460px] w-auto object-contain rounded shadow-sm filter contrast-[105%]" />
+              <div class="absolute bottom-2 right-2 bg-paper/90 px-2 py-0.5 text-[10px] font-serif text-ink-mute rounded border border-line-border/60">
+                ${data.right.caption}
+              </div>
+            </div>
+          `;
+        } else {
+          rightEl.innerHTML = data.right.body;
+        }
+      }
+
+      // 버튼 활성/비활성화
+      if (prevBtn) prevBtn.disabled = (index === 0);
+      if (nextBtn) {
+        nextBtn.disabled = (index === storyBookData.length - 1);
+        nextBtn.innerHTML = (index === storyBookData.length - 1) 
+          ? `<span>마지막 페이지</span><span class="material-symbols-outlined text-sm">done</span>`
+          : `<span>다음 장 넘기기</span><span class="material-symbols-outlined text-sm">east</span>`;
+      }
+
+      // 썸네일 도트 활성화
+      document.querySelectorAll('.book-dot-nav').forEach((dot, dIdx) => {
+        if (dIdx === index) {
+          dot.classList.add('bg-rust', 'w-5');
+          dot.classList.remove('bg-line-border', 'w-2');
+        } else {
+          dot.classList.remove('bg-rust', 'w-5');
+          dot.classList.add('bg-line-border', 'w-2');
+        }
+      });
+    }
+
+    function openStoryBook() {
+      const closedCover   = document.getElementById('bookClosedCover');
+      const spreadWrapper = document.getElementById('bookSpreadWrapper');
+      playPageTurnSound();
+
+      if (closedCover) closedCover.classList.add('hidden');
+      if (spreadWrapper) {
+        spreadWrapper.classList.remove('hidden');
+        renderStorySpread(currentStorySpread);
+      }
+    }
+
+    function closeStoryBook() {
+      const closedCover   = document.getElementById('bookClosedCover');
+      const spreadWrapper = document.getElementById('bookSpreadWrapper');
+      playPageTurnSound();
+
+      if (spreadWrapper) spreadWrapper.classList.add('hidden');
+      if (closedCover)   closedCover.classList.remove('hidden');
+    }
+
+    // 3D 카드 플립 토글 (작업 노트 공개)
+    function toggleCardFlip(cardEl, event) {
+      if (!cardEl) return;
+      cardEl.classList.toggle('is-flipped');
+      playPageTurnSound();
+    }
+
+    function flipBookNext() {
+      if (currentStorySpread < storyBookData.length - 1) {
+        const bookOpened = document.getElementById('bookOpenedBook');
+        if (bookOpened) {
+          bookOpened.classList.remove('page-turn-anim-right', 'page-turn-anim-left');
+          void bookOpened.offsetWidth;
+          bookOpened.classList.add('page-turn-anim-right');
+        }
+        playPageTurnSound();
+        currentStorySpread++;
+        renderStorySpread(currentStorySpread);
+      }
+    }
+
+    function flipBookPrev() {
+      if (currentStorySpread > 0) {
+        const bookOpened = document.getElementById('bookOpenedBook');
+        if (bookOpened) {
+          bookOpened.classList.remove('page-turn-anim-right', 'page-turn-anim-left');
+          void bookOpened.offsetWidth;
+          bookOpened.classList.add('page-turn-anim-left');
+        }
+        playPageTurnSound();
+        currentStorySpread--;
+        renderStorySpread(currentStorySpread);
+      }
+    }
+
+    // 도트 네비게이션 생성
+    (function initBookDots() {
+      const container = document.getElementById('bookDotsNav');
+      if (!container) return;
+      container.innerHTML = '';
+      storyBookData.forEach((_, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'book-dot-nav h-2 rounded-full transition-all duration-300 ' + (idx === 0 ? 'bg-rust w-5' : 'bg-line-border w-2');
+        btn.title = `${idx + 1}번째 장`;
+        btn.onclick = () => {
+          playPageTurnSound();
+          currentStorySpread = idx;
+          renderStorySpread(idx);
+        };
+        container.appendChild(btn);
+      });
+    })();
+
+    // 키보드 좌우 화살표로 책장 넘기기 지원
+    document.addEventListener('keydown', (e) => {
+      const spreadWrapper = document.getElementById('bookSpreadWrapper');
+      if (spreadWrapper && !spreadWrapper.classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') flipBookNext();
+        if (e.key === 'ArrowLeft')  flipBookPrev();
+      }
+    });
+
+    // ============================================================
+    // B. 연필 커서 제어
+    // ============================================================
+    (function() {
+      const pencil = document.getElementById('pencilCursor');
+      let mouseX = -100, mouseY = -100;
+      let curX = -100, curY = -100;
+
+      function showPencil() {
+        pencil.style.display = 'block';
+        document.body.classList.add('pencil-active');
+      }
+      function hidePencil() {
+        pencil.style.display = 'none';
+        document.body.classList.remove('pencil-active');
+      }
+
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        const intro = document.getElementById('cameraIntro');
+        if (!intro || intro.style.display === 'none') {
+          showPencil();
+        }
+      });
+      document.addEventListener('mouseleave', hidePencil);
+
+      function animateCursor() {
+        curX += (mouseX - curX) * 0.22;
+        curY += (mouseY - curY) * 0.22;
+        pencil.style.left = curX + 'px';
+        pencil.style.top  = curY + 'px';
+        requestAnimationFrame(animateCursor);
+      }
+      animateCursor();
+    })();
+
+    // ============================================================
+    // C. 마우스 연필 실시간 스케치 드로잉 캔버스 (Live Pencil Trail)
+    // ============================================================
+    (function() {
+      const canvas = document.getElementById('pencilTrailCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resize() {
+        canvas.width  = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const points = [];
+      let isMoving = false;
+      let lastMoveTime = 0;
+
+      document.addEventListener('mousemove', (e) => {
+        const intro = document.getElementById('cameraIntro');
+        if (intro && intro.style.display !== 'none') return;
+
+        // 연필 심의 실제 위치 (커서 끝점)
+        points.push({
+          x: e.clientX,
+          y: e.clientY,
+          time: Date.now(),
+          life: 1.0
+        });
+        isMoving = true;
+        lastMoveTime = Date.now();
+      });
+
+      function renderTrail() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const now = Date.now();
+
+        // 1.8초 동안 서서히 사라짐
+        for (let i = points.length - 1; i >= 0; i--) {
+          const p = points[i];
+          const age = now - p.time;
+          if (age > 1800) {
+            points.splice(i, 1);
+          } else {
+            p.life = 1 - (age / 1800);
+          }
+        }
+
+        if (points.length > 2) {
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+
+          for (let i = 1; i < points.length; i++) {
+            const p1 = points[i - 1];
+            const p2 = points[i];
+
+            const dist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+            if (dist > 120) continue; // 큰 점프는 그리지 않음
+
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(p2.x, p2.y);
+
+            // 연필 흑연 질감 색상 (속도와 생명주기에 반응)
+            const alpha = Math.min(0.28, p2.life * 0.35);
+            ctx.strokeStyle = `rgba(40, 39, 34, ${alpha})`;
+            ctx.lineWidth = Math.max(1, 2.5 * p2.life);
+            ctx.stroke();
+          }
+        }
+
+        requestAnimationFrame(renderTrail);
+      }
+      requestAnimationFrame(renderTrail);
+    })();
+
+    // ============================================================
+    // D. 잉크 튐 효과 (클릭 시 세련된 잉크 번짐만 발생)
+    // ============================================================
+    (function() {
+      const container = document.getElementById('inkSplashContainer');
+      const colors = ['default', 'default', 'default', 'colored', 'rust'];
+
+      document.addEventListener('click', (e) => {
+        const intro = document.getElementById('cameraIntro');
+        if (intro && intro.style.display !== 'none') return;
+
+        createInkSplashOnly(e.clientX, e.clientY);
+      });
+
+      function createInkSplashOnly(cx, cy) {
+        // 1. 잉크 중앙 번짐
+        const splash = document.createElement('div');
+        splash.className = 'ink-splash';
+        const size = 32 + Math.random() * 24;
+        splash.style.cssText = `
+          left: ${cx - size/2}px;
+          top:  ${cy - size/2}px;
+          width: ${size}px;
+          height: ${size}px;
+        `;
+        container.appendChild(splash);
+
+        // 2. 사방으로 튀어나가는 잉크 방울들
+        const dropCount = 9 + Math.floor(Math.random() * 6);
+        for (let i = 0; i < dropCount; i++) {
+          const drop = document.createElement('div');
+          const colorClass = colors[Math.floor(Math.random() * colors.length)];
+          drop.className = 'ink-drop' + (colorClass !== 'default' ? ' ' + colorClass : '');
+
+          const angle = (Math.PI * 2 / dropCount) * i + (Math.random() - 0.5) * 0.7;
+          const dist  = 22 + Math.random() * 45;
+          const tx    = Math.cos(angle) * dist;
+          const ty    = Math.sin(angle) * dist;
+          const dsize = 2.5 + Math.random() * 7;
+          const delay = Math.random() * 0.07;
+
+          drop.style.cssText = `
+            left: ${cx - dsize/2}px;
+            top:  ${cy - dsize/2}px;
+            width: ${dsize}px;
+            height: ${dsize}px;
+            --tx: ${tx}px;
+            --ty: ${ty}px;
+            animation-delay: ${delay}s;
+          `;
+          container.appendChild(drop);
+        }
+
+        // 애니메이션 후 청소
+        setTimeout(() => {
+          splash.remove();
+          container.querySelectorAll('.ink-drop').forEach(el => el.remove());
+        }, 1200);
+      }
+    })();
+
+    // ============================================================
+    // E. 둥실둥실 실제로 살아 움직이는 뭉게구름 배경 (Live Moving Cloud Engine)
+    // ============================================================
+    (function() {
+      const canvas = document.getElementById('cloudCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resize() {
+        canvas.width  = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      // 사실적인 적운(Cumulus) 뭉게구름 클래스
+      class RealisticCumulus {
+        constructor(startSpread) {
+          this.init(startSpread);
+        }
+
+        init(startSpread) {
+          this.width   = 360 + Math.random() * 420;
+          this.height  = this.width * (0.36 + Math.random() * 0.22);
+          // 시작 위치: 처음 로드 시에는 화면 전체에 고르게 분산, 이후에는 왼쪽 바깥에서 출발
+          this.x       = startSpread ? (Math.random() * (canvas.width + this.width) - this.width * 0.5) : (-this.width - 50);
+          this.y       = Math.random() * (canvas.height * 0.85);
+          // 확실하게 눈에 띄게 흘러가는 속도! (기존 0.14 -> 0.75 ~ 1.55 픽셀/프레임)
+          this.speed   = 0.75 + Math.random() * 0.8;
+          this.opacity = 0.55 + Math.random() * 0.35;
+          this.wobble  = Math.random() * Math.PI * 2;
+          this.wobbleSpeed = 0.008 + Math.random() * 0.012;
+
+          // 28~40개의 다층 퍼프로 사실적인 구름 볼륨 생성
+          this.puffs = [];
+          const puffCount = 30 + Math.floor(Math.random() * 12);
+
+          // 1. 하단 평평한 그림자 베이스
+          for (let i = 0; i < 9; i++) {
+            const rx = (i / 9 - 0.5) * (this.width * 0.8);
+            const ry = this.height * 0.26 + (Math.random() - 0.5) * 12;
+            const radius = this.height * (0.34 + Math.random() * 0.18);
+            this.puffs.push({
+              x: rx,
+              y: ry,
+              r: radius,
+              type: 'base'
+            });
+          }
+
+          // 2. 상단 둥글둥글 솟아오른 양털 돔
+          for (let i = 0; i < puffCount - 9; i++) {
+            const rx = (Math.random() - 0.5) * (this.width * 0.88);
+            const normX = Math.abs(rx / (this.width * 0.5));
+            const maxHeight = (1 - normX * 0.75) * (this.height * 0.52);
+            const ry = -maxHeight + (Math.random() * maxHeight * 0.85);
+            const radius = this.height * (0.30 + (1 - normX) * 0.32);
+
+            this.puffs.push({
+              x: rx,
+              y: ry,
+              r: radius,
+              type: 'dome'
+            });
+          }
+        }
+
+        update() {
+          // 오른쪽으로 계속 전진
+          this.x += this.speed;
+          this.wobble += this.wobbleSpeed;
+          this.currentY = this.y + Math.sin(this.wobble) * 7;
+
+          // 캔버스 오른쪽 밖으로 완전히 벗어나면 왼쪽 바깥에서 즉시 재시작!
+          if (this.x - this.width * 0.5 > canvas.width) {
+            this.init(false);
+          }
+        }
+
+        draw() {
+          ctx.save();
+          ctx.translate(this.x, this.currentY);
+          ctx.globalAlpha = this.opacity;
+
+          // 1단계: 하단 입체 섀도우 렌더링 (따뜻한 은은한 베이지-슬레이트 그림자)
+          for (const p of this.puffs) {
+            if (p.type === 'base') {
+              const grad = ctx.createRadialGradient(
+                p.x, p.y + p.r * 0.25, p.r * 0.1,
+                p.x, p.y, p.r
+              );
+              grad.addColorStop(0,   'rgba(195, 185, 168, 0.55)');
+              grad.addColorStop(0.5, 'rgba(210, 202, 188, 0.35)');
+              grad.addColorStop(1,   'rgba(240, 235, 225, 0)');
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = grad;
+              ctx.fill();
+            }
+          }
+
+          // 2단계: 상단 햇빛 받는 돔 렌더링 (보송보송한 소프트 화이트 & 크림 아이보리)
+          for (const p of this.puffs) {
+            if (p.type === 'dome') {
+              const grad = ctx.createRadialGradient(
+                p.x, p.y - p.r * 0.32, p.r * 0.08,
+                p.x, p.y, p.r
+              );
+              grad.addColorStop(0,   'rgba(255, 255, 255, 0.92)');
+              grad.addColorStop(0.35,'rgba(252, 248, 240, 0.75)');
+              grad.addColorStop(0.75,'rgba(242, 235, 222, 0.35)');
+              grad.addColorStop(1,   'rgba(235, 228, 215, 0)');
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = grad;
+              ctx.fill();
+            }
+          }
+
+          ctx.restore();
+        }
+      }
+
+      // 상층권 깃털 구름 (Wispy Cirrus)
+      class WispyCirrus {
+        constructor(startSpread) {
+          this.init(startSpread);
+        }
+        init(startSpread) {
+          this.width   = 450 + Math.random() * 550;
+          this.height  = 40 + Math.random() * 60;
+          this.x       = startSpread ? (Math.random() * (canvas.width + this.width) - this.width * 0.5) : (-this.width - 50);
+          this.y       = Math.random() * (canvas.height * 0.55);
+          this.speed   = 0.45 + Math.random() * 0.55;
+          this.opacity = 0.35 + Math.random() * 0.3;
+        }
+        update() {
+          this.x += this.speed;
+          if (this.x - this.width * 0.5 > canvas.width) {
+            this.init(false);
+          }
+        }
+        draw() {
+          ctx.save();
+          ctx.translate(this.x, this.y);
+          ctx.globalAlpha = this.opacity;
+          const grad = ctx.createLinearGradient(0, 0, this.width, 0);
+          grad.addColorStop(0,   'rgba(255, 255, 255, 0)');
+          grad.addColorStop(0.3, 'rgba(255, 255, 255, 0.6)');
+          grad.addColorStop(0.7, 'rgba(250, 245, 235, 0.5)');
+          grad.addColorStop(1,   'rgba(255, 255, 255, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.ellipse(this.width / 2, this.height / 2, this.width / 2, this.height / 2, -0.04, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+
+      // 12개의 구름 (화면 전체에 골고루 분산 배치되어 끊김 없이 계속 지나감)
+      const clouds = [
+        ...Array.from({ length: 4 }, () => new WispyCirrus(true)),
+        ...Array.from({ length: 8 }, () => new RealisticCumulus(true))
+      ];
+
+      function animateClouds() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const c of clouds) {
+          c.update();
+          c.draw();
+        }
+        requestAnimationFrame(animateClouds);
+      }
+      requestAnimationFrame(animateClouds);
+    })();
+
+    // ============================================================
+    // F. 모든 작품 카드 3D 패럴랙스 틸트 (Parallax 3D Card Tilt)
+    // ============================================================
+    (function() {
+      const cards = document.querySelectorAll('.paper-frame');
+      
+      cards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          
+          const rotateX = ((y - centerY) / centerY) * -9;
+          const rotateY = ((x - centerX) / centerX) * 9;
+          
+          card.style.transform = `perspective(800px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale(1.03)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg) scale(1)';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

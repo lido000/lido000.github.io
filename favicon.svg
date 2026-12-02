@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#F5F1E8" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#D8D0C3" stroke-width="1.5" />
+  <!-- 열린 이야기책 실루엣 -->
+  <path d="M14 20 C20 17, 27 18, 32 22 C37 18, 44 17, 50 20 L50 45 C44 42, 37 43, 32 47 C27 43, 20 42, 14 45 Z" fill="#FBF9F4" stroke="#282722" stroke-width="2.2" stroke-linejoin="round" />
+  <line x1="32" y1="22" x2="32" y2="47" stroke="#282722" stroke-width="1.8" />
+  <!-- 책갈피 리본 -->
+  <path d="M40 18.5 L40 31 L43 28.5 L46 31 L46 18.5 Z" fill="#74765A" />
+  <!-- 연필 포인트 -->
+  <path d="M19 30 L27 27 M19 35 L26 33" stroke="#9A5F4B" stroke-width="2" stroke-linecap="round" />
+</svg>
